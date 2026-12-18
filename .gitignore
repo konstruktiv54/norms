@@ -1,0 +1,210 @@
+# Репозиторий содержит только выверенные нормы и пособия.
+# Всё остальное в корне (raw/, _tmp*/ и любые другие файлы/папки) игнорируется.
+/*
+!/.gitignore
+!/GOST_R_58901-2020/
+!/ODM218.2.027-2012/
+!/SP15.13330/
+!/SP16.13330/
+!/SP20.13330/
+!/SP22.13330/
+!/SP24.13330/
+!/SP260.1325800/
+!/SP266.1325800/
+!/SP294.1325800/
+!/SP337.1325800/
+!/SP35.13330/
+!/SP430.1325800/
+!/SP468.1325800/
+!/SP472.1325800/
+!/SP63.13330/
+!/SP64.13330/
+!/Пособие Краковского СП63.13330.2012/
+!/Пособие СП63.13330.2018/
+!/ПП87/
+
+# Резервные копии и служебный мусор внутри папок
+images_backup/
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Временно исключённые файлы-плейсхолдеры Google Drive (не читаются с диска)
+/SP16.13330/images/sp16_fig10.png
+/SP16.13330/images/sp16_fig11.png
+/SP16.13330/images/sp16_fig12.png
+/SP16.13330/images/sp16_fig13.png
+/SP16.13330/images/sp16_fig14.png
+/SP16.13330/images/sp16_fig15.png
+/SP16.13330/images/sp16_fig2.png
+/SP16.13330/images/sp16_fig21a.png
+/SP16.13330/images/sp16_fig3.png
+/SP16.13330/images/sp16_fig4.png
+/SP16.13330/images/sp16_fig5.png
+/SP16.13330/images/sp16_fig6.png
+/SP16.13330/images/sp16_fig7.png
+/SP16.13330/images/sp16_fig8.png
+/SP16.13330/images/sp16_fig9.png
+/SP16.13330/images/sp16_fig_d1.png
+/SP16.13330/images/sp16_fig_i1.png
+/SP16.13330/images/sp16_fig_zh1.png
+/SP16.13330/images/sp16_tab_d2_t1.png
+/SP16.13330/images/sp16_tab_d2_t10.png
+/SP16.13330/images/sp16_tab_d2_t11.png
+/SP16.13330/images/sp16_tab_d2_t2.png
+/SP16.13330/images/sp16_tab_d2_t3.png
+/SP16.13330/images/sp16_tab_d2_t4.png
+/SP16.13330/images/sp16_tab_d2_t5.png
+/SP16.13330/images/sp16_tab_d2_t6.png
+/SP16.13330/images/sp16_tab_d2_t7.png
+/SP16.13330/images/sp16_tab_d2_t8.png
+/SP16.13330/images/sp16_tab_d2_t9.png
+/SP16.13330/images/sp16_tab_d5_delta_00.png
+/SP16.13330/images/sp16_tab_d5_delta_m05.png
+/SP16.13330/images/sp16_tab_d5_delta_m10.png
+/SP16.13330/images/sp16_tab_d5_delta_p05.png
+/SP16.13330/images/sp16_tab_d6_t1.png
+/SP16.13330/images/sp16_tab_d6_t2.png
+/SP16.13330/images/sp16_tab_d6_t3.png
+/SP16.13330/images/sp16_tab_d6_t4.png
+/SP16.13330/images/sp16_tab_d6_t4a.png
+/SP16.13330/images/sp16_tab_e1_t1.png
+/SP16.13330/images/sp16_tab_e1_t2.png
+/SP16.13330/images/sp16_tab_e1_t3.png
+/SP16.13330/images/sp16_tab_e1_t4.png
+/SP16.13330/images/sp16_tab_e1_t5.png
+/SP16.13330/images/sp16_tab_e1_t6.png
+/SP16.13330/images/sp16_tab_e1_t7.png
+/SP16.13330/images/sp16_tab_e1_t8.png
+/SP16.13330/images/sp16_tab_e1_t9.png
+/SP16.13330/images/sp16_tab_i1_scheme.png
+/SP16.13330/images/sp16_tab_i2_scheme.png
+/SP16.13330/images/sp16_tab_i3_scheme1.png
+/SP16.13330/images/sp16_tab_i3_scheme2.png
+/SP16.13330/images/sp16_tab_i4_scheme1.png
+/SP16.13330/images/sp16_tab_i4_scheme2.png
+/SP16.13330/images/sp16_tab_k1_1.png
+/SP16.13330/images/sp16_tab_k1_10.png
+/SP16.13330/images/sp16_tab_k1_11.png
+/SP16.13330/images/sp16_tab_k1_12.png
+/SP16.13330/images/sp16_tab_k1_13.png
+/SP16.13330/images/sp16_tab_k1_14.png
+/SP16.13330/images/sp16_tab_k1_15.png
+/SP16.13330/images/sp16_tab_k1_16.png
+/SP16.13330/images/sp16_tab_k1_17.png
+/SP16.13330/images/sp16_tab_k1_18.png
+/SP16.13330/images/sp16_tab_k1_19.png
+/SP16.13330/images/sp16_tab_k1_2.png
+/SP16.13330/images/sp16_tab_k1_20.png
+/SP16.13330/images/sp16_tab_k1_21.png
+/SP16.13330/images/sp16_tab_k1_3.png
+/SP16.13330/images/sp16_tab_k1_4.png
+/SP16.13330/images/sp16_tab_k1_5.png
+/SP16.13330/images/sp16_tab_k1_6.png
+/SP16.13330/images/sp16_tab_k1_7.png
+/SP16.13330/images/sp16_tab_k1_8.png
+/SP16.13330/images/sp16_tab_k1_9.png
+/SP16.13330/images/sp16_tab_zh1_load_1.png
+/SP16.13330/images/sp16_tab_zh1_load_2.png
+/SP16.13330/images/sp16_tab_zh1_load_3.png
+/SP16.13330/images/sp16_tab_zh1_load_4.png
+/SP16.13330/images/sp16_tab_zh1_load_5.png
+/SP16.13330/images/sp16_tab_zh1_load_6.png
+/SP16.13330/images/sp16_tab_zh1_load_7.png
+/SP16.13330/images/sp16_tab_zh1_load_8.png
+/SP16.13330/images/sp16_tab_zh1_load_9.png
+/SP16.13330/images/sp16_tab_zh1_mom_1.png
+/SP16.13330/images/sp16_tab_zh1_mom_2.png
+/SP16.13330/images/sp16_tab_zh1_mom_3.png
+/SP16.13330/images/sp16_tab_zh1_mom_3_1.png
+/SP16.13330/images/sp16_tab_zh1_mom_3_2.png
+/SP16.13330/images/sp16_tab_zh1_mom_3_3.png
+/SP16.13330/images/sp16_tab_zh1_mom_4.png
+/SP16.13330/images/sp16_tab_zh1_mom_5.png
+/SP16.13330/images/sp16_tab_zh1_mom_6.png
+/SP16.13330/images/sp16_tab_zh1_mom_7.png
+/SP16.13330/images/sp16_tab_zh1_mom_8.png
+/SP16.13330/images/sp16_tab_zh1_mom_9.png
+/SP16.13330/images/sp16_tab_zh1_mom_row2.png
+/SP16.13330/images/sp16_tab_zh4_t1.png
+/SP16.13330/images/sp16_tab_zh4_t2.png
+/SP16.13330/images/sp16_tab_zh4_t3.png
+/SP16.13330/images/sp16_tab_zh4_t4.png
+/SP16.13330/images/sp16_table30.png
+/SP16.13330/images/table10_type1.png
+/SP16.13330/images/table10_type2.png
+/SP16.13330/images/table10_type3.png
+/SP16.13330/images/table10_type4.png
+/SP16.13330/images/table21_type1.png
+/SP16.13330/images/table21_type2.png
+/SP16.13330/images/table21_type3.png
+/SP16.13330/images/table21_type4.png
+/SP16.13330/images/table22_type1.png
+/SP16.13330/images/table22_type2.png
+/SP16.13330/images/table22_type3.png
+/SP16.13330/images/table22_type4.png
+/SP16.13330/images/table22_type5.png
+/SP16.13330/images/table23_type1.png
+/SP16.13330/images/table23_type2.png
+/SP16.13330/images/table23_type3.png
+/SP16.13330/images/table23_type4.png
+/SP16.13330/images/table30_case1.png
+/SP16.13330/images/table30_case2.png
+/SP16.13330/images/table30_case3.png
+/SP16.13330/images/table30_case4.png
+/SP16.13330/images/table30_case5.png
+/SP16.13330/images/table30_case6.png
+/SP16.13330/images/table30_case7.png
+/SP16.13330/images/table30_case8.png
+/SP16.13330/images/table31_braced_case_p0.png
+/SP16.13330/images/table31_braced_case_pinf.png
+/SP16.13330/images/table31_braced_multi.png
+/SP16.13330/images/table31_braced_multistory.png
+/SP16.13330/images/table31_free_1story.png
+/SP16.13330/images/table31_free_case_p0.png
+/SP16.13330/images/table31_free_case_pinf.png
+/SP16.13330/images/table31_free_multi.png
+/SP16.13330/images/table31_free_multistory.png
+/SP16.13330/images/table31_free_p0.png
+/SP16.13330/images/table31_free_pinf.png
+/SP16.13330/images/table7_type_a.png
+/SP16.13330/images/table7_type_b.png
+/SP16.13330/images/table7_type_c.png
+/SP16.13330/images/table8_type1.png
+/SP16.13330/images/table8_type2.png
+/SP16.13330/images/table8_type3.png
+/SP16.13330/images/table9_type1.png
+/SP16.13330/images/table9_type2.png
+/SP16.13330/images/table9_type3.png
+/SP16.13330/images/table9_type4.png
+/SP16.13330/images/Рисунок 1.png
+/SP16.13330/images/Рисунок 10.png
+/SP16.13330/images/Рисунок 11.png
+/SP16.13330/images/Рисунок 12.png
+/SP16.13330/images/Рисунок 13.png
+/SP16.13330/images/Рисунок 14.png
+/SP16.13330/images/Рисунок 15.png
+/SP16.13330/images/Рисунок 16.png
+/SP16.13330/images/Рисунок 17.png
+/SP16.13330/images/Рисунок 18.png
+/SP16.13330/images/Рисунок 19.png
+/SP16.13330/images/Рисунок 1_1.png
+/SP16.13330/images/Рисунок 1_2.png
+/SP16.13330/images/Рисунок 2.png
+/SP16.13330/images/Рисунок 20.png
+/SP16.13330/images/Рисунок 21.png
+/SP16.13330/images/Рисунок 22.png
+/SP16.13330/images/Рисунок 23.png
+/SP16.13330/images/Рисунок 24.png
+/SP16.13330/images/Рисунок 3.png
+/SP16.13330/images/Рисунок 4.png
+/SP16.13330/images/Рисунок 5.png
+/SP16.13330/images/Рисунок 6.png
+/SP16.13330/images/Рисунок 7.png
+/SP16.13330/images/Рисунок 8.png
+/SP16.13330/images/Рисунок 9.png
+/SP16.13330/images/Рисунок Д.1.png
+/SP16.13330/images/Рисунок Ж.1.png
+/SP16.13330/images/Рисунок И.1.png
