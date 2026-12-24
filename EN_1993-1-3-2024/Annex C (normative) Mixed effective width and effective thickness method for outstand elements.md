@@ -30,6 +30,13 @@ $\bar{\lambda}_p$ is the relative slenderness for local buckling of plane elemen
 
 **Table C.1 — Outstand compression elements** *(PDF 211, печатная с. 207)*
 
-![[images/en1993_3_tabC1.png]]
+| Stress distribution | Effective width and thickness |
+|---|---|
+| **Maximum compression at free longitudinal edge** | |
+| ![[images/en1993_3_schC1_r1.png]] | **$1 \ge \psi \ge 0$**<br>$b_{e0} = 0{,}42\,b_p$<br>$t_{eff} = (1{,}75\,\rho - 0{,}75)\,t$ |
+| ![[images/en1993_3_schC1_r2.png]] | **$\psi < 0$**<br>$b_{e0} = \dfrac{0{,}42\,b_p}{(1 - \psi)} + b_t < b_p$<br>$b_t = \dfrac{\psi\,b_p}{(\psi - 1)}$<br>$t_{eff} = (1{,}75\,\rho - 0{,}75 - 0{,}15\,\psi)\,t$ |
+| **Maximum compression at supported longitudinal edge** | |
+| ![[images/en1993_3_schC1_r3.png]] | **$1 \ge \psi \ge 0$**<br>$b_{e0} = 0{,}42\,b_p$<br>$t_{eff} = (1{,}75\,\rho - 0{,}75)\,t$ |
+| ![[images/en1993_3_schC1_r4.png]] | **$\psi < 0$**<br>$b_{e0} = \dfrac{0{,}42\,b_p}{(1 - \psi)}$<br>$b_t = \dfrac{\psi\,b_p}{(\psi - 1)}$<br>$t_{eff} = (1{,}75\,\rho - 0{,}75)\,t$ |
 
 > Текст перенесен и сверен по растрам страниц PDF 210–211 (печатные с. 206–207) (2026-12-19). [[_Состояние сверки EN 1993-1-3-2024|Состояние сверки]].

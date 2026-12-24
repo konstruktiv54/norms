@@ -485,7 +485,12 @@ $l_{sb}$ is the nominal length of stiff bearing. If two transverse forces equal 
 
 **Table 8.5 — Loading conditions** *(PDF 99, печатная с. 95)*
 
-![[images/en1993_3_tab85.png]]
+| No | Loading condition | Loading pattern | Criterion |
+|---|---|---|---|
+| 1 | EOF – end one-flange loading | ![[images/en1993_3_sch85_r1.png]] | $l_{end} \le 1{,}5\,h$ |
+| 2 | IOF – internal one-flange loading | ![[images/en1993_3_sch85_r2.png]] | $l_{end} > 1{,}5\,h$ |
+| 3 | ETF – end two-flange loading | ![[images/en1993_3_sch85_r3.png]] | $l_{end} \le 1{,}5\,h$<br>$l_{spac} \le 1{,}5\,h$ |
+| 4 | ITF – internal two-flange loading | ![[images/en1993_3_sch85_r4.png]] | $l_{end} > 1{,}5\,h$<br>$l_{spac} \le 1{,}5\,h$ |
 
 ![[images/en1993_3_fig88.png]]
 
@@ -589,7 +594,15 @@ The maximum design value of the effective bearing length is $l_{bl} = 200$ mm.
 
 **Table 8.6 — Loads and support reactions — Loading categories for cross-sections with two or more webs** *(PDF 102, печатная с. 98)*
 
-![[images/en1993_3_tab86.png]]
+| Loading pattern | Loading category and criterion |
+|---|---|
+| ![[images/en1993_3_sch86_r1.png]] | Category 1:<br>— load applied with a clear distance $l_{spac} \le 1{,}5\,h$ to the nearest support; |
+| ![[images/en1993_3_sch86_r2.png]] | Category 1:<br>— load applied with a clear distance $l_{end} \le 1{,}5\,h$ to a free end; |
+| ![[images/en1993_3_sch86_r3.png]] | Category 1:<br>— end support reaction with a clear distance $l_{end} \le 1{,}5\,h$ to a free end. |
+| ![[images/en1993_3_sch86_r4.png]] | Category 2:<br>— load applied with a clear distance $l_{spac} > 1{,}5\,h$ to the nearest support; |
+| ![[images/en1993_3_sch86_r5.png]] | Category 2:<br>— load applied with a clear distance $l_{end} > 1{,}5\,h$ to a free end; |
+| ![[images/en1993_3_sch86_r6.png]] | Category 2:<br>— end support reaction with a clear distance $l_{end} > 1{,}5\,h$ to a free end; |
+| ![[images/en1993_3_sch86_r7.png]] | Category 2:<br>— internal support reaction with no localized loading applied within a distance of $1{,}5\,h$. |
 
 (6) The value of the coefficient $K_1$ should be determined as follows:
 
@@ -847,7 +860,12 @@ $R_{w,Rd}$ is the design value of the resistance of the web to transverse forces
 
 **Table 8.7 — Appropriate buckling curve for various types of cross-sections** *(PDF 110, печатная с. 106)*
 
-![[images/en1993_3_tab87.png]]
+| Type of cross-section | Buckling about axis | Buckling curve |
+|---|---|---|
+| ![[images/en1993_3_sch87_r1.png]] | any<br><br>any | b<br>if $f_{yb}$ is used<br><br>c<br>if $f_{ya}$ is used |
+| ![[images/en1993_3_sch87_r2.png]] | $y$-$y$<br>$z$-$z$ | a<br>b |
+| ![[images/en1993_3_sch87_r3.png]] | any | b |
+| ![[images/en1993_3_sch87_r4.png]]<br>or other cross-section | any | c |
 
 (5) The elastic critical buckling load $N_{cr,T}$ for torsional buckling of a member subject to compression may be determined from Formula (8.68):
 
@@ -909,7 +927,15 @@ $y_0$, $i_0$ are defined in (5).
 
 **Table 8.8 — Torsional and warping restraint provided by connections** *(PDF 112, печатная с. 108)*
 
-![[images/en1993_3_tab88.png]]
+| Case | Scheme |
+|---|---|
+| (a) Connections which provide partial restraint against torsion and warping | ![[images/en1993_3_sch88_a.png]] |
+| (b) Connections which provide significant restraint against torsion and warping<br>Hollow sections or sections with bolts passing through two webs per member: | ![[images/en1993_3_sch88_b.png]] |
+
+**Key**
+
+1 column to be considered
+2 web of connected member
 
 #### 8.2.4 Lateral-torsional buckling of members subject to bending
 

@@ -127,7 +127,12 @@ $F_{p,Rd}$, $F_{o,Rd}$, $F_{b,Rd}$ and $F_{n,Rd}$ are the design value of the re
 
 **Table 10.1 — Fasteners not located centrally in troughs of sheeting** *(PDF 121, печатная с. 117)*
 
-![[images/en1993_3_tab101.png]]
+| Case | Requirement | Reduction factor |
+|---|---|---|
+| ![[images/en1993_3_sch101_r1.png]] | $b_u \le 150\ \text{mm}$ | $1{,}0$ if $e_f \le b_u/4$<br>$0{,}9$ if $e_f > b_u/4$ |
+| ![[images/en1993_3_sch101_r2.png]] | $150\ \text{mm} < b_u \le 265\ \text{mm}$ | $0{,}5$ if $0 < e_f \le b_u/4$<br>$0{,}7$ if $b_u/4 < e_f \le b_u/2$ |
+| ![[images/en1993_3_sch101_r3.png]] | If $b_u > 265\ \text{mm}$, at least two fasteners are necessary | For fasteners I and R:<br>I: $0{,}0$<br>R: $0{,}7$ if $a_f \le 75\ \text{mm}$<br>R: $0{,}35$ if $a_f > 75\ \text{mm}$ |
+| ![[images/en1993_3_sch101_r4.png]] | Cross-sections such as Z-, C- or $\Sigma$-section | See 11.1.6<br>for calculation of forces in fasteners |
 
 (9) The effects of the distortion may be neglected if the design value of the resistance of the fastenings is obtained from Tables 10.2 to 10.5 and the fastening is made through a flange not more than 150 mm wide.
 
@@ -147,25 +152,113 @@ $F_{p,Rd}$, $F_{o,Rd}$, $F_{b,Rd}$ and $F_{n,Rd}$ are the design value of the re
 
 **Table 10.2 — Design values of the resistances of blind rivets** *(PDF 122, печатная с. 118)*
 
-![[images/en1993_3_tab102.png]]
+| Provision | Resistance / condition |
+|---|---|
+| **Rivets loaded in shear:** $^{a}$ | |
+| Bearing resistance: | $F_{b,Rd} = \dfrac{\alpha_r d t_I f_{u,I}}{\gamma_{M2}}$ &nbsp; but &nbsp; $F_{b,Rd} \le \dfrac{e_1 t_I f_{u,I}}{1{,}2 \gamma_{M2}}$ |
+| where $\alpha_r$ is given by the following: | |
+| — if $t_I = t_{II}$: | $\alpha_r = 3{,}6\sqrt{t_I/d}$ &nbsp; but &nbsp; $\alpha_r \le 2{,}1$ |
+| — if $t_{II} \ge 2{,}5 t_I$: | $\alpha_r = 2{,}1$ |
+| — if $t_I < t_{II} < 2{,}5 t_I$: | $\alpha_r$ should be obtained by linear interpolation. |
+| Net-section resistance: | $F_{n,Rd} = \min\left(\dfrac{A_{net,I} f_{u,I}}{\gamma_{M2}}; \dfrac{A_{net,II} f_{u,II}}{\gamma_{M2}}\right)$ |
+| Shear resistance: | The shear resistance $F_{v,Rk}$ or $F_{v,Rd}$ is to be determined by testing and $F_{v,Rd} = \dfrac{F_{v,Rk}}{\gamma_{M2}}$ |
+| Conditions: $^{d}$ | $F_{v,Rd} \ge 1{,}2 \dfrac{F_{b,Rd}}{n_f \beta_{Lf}}$ &nbsp; or &nbsp; $\sum F_{v,Rd} \ge 1{,}2 F_{n,Rd}$ |
+| **Rivets loaded in tension:** $^{b}$ | |
+| Pull-through resistance: | The pull-through resistance $F_{p,Rk}$ or $F_{p,Rd}$ is to be determined by testing. |
+| Pull-out resistance: | The pull-out resistance $F_{o,Rk}$ or $F_{o,Rd}$ is to be determined by testing. |
+| Tensile resistance: | The tensile resistance $F_{t,Rk}$ or $F_{t,Rd}$ is to be determined by testing. |
+| Conditions: $^{d}$ | $F_{t,Rd} \ge F_{p,Rd}$ or $F_{t,Rd} \ge F_{o,Rd}$ |
+| **Range of validity:** $^{c}$ | |
+| | $e_1 \ge 1{,}5 d$; $p_1 \ge 3 d$; $2{,}6\ \text{mm} \le d \le 6{,}4\ \text{mm}$<br>$e_2 \ge 1{,}5$; $p_2 \ge 3 d$; $f_u \le 550\ \text{N/mm}^2$ |
+
+$^{a}$ It is assumed that the thinnest sheet is adjacent to the preformed head of the blind rivet, i.e. $t_I \le t_{II}$. Otherwise $t_I = t_{II}$ should be assumed in design.
+$^{b}$ Blind rivets are not usually used in tension.
+$^{c}$ Blind rivets may be used beyond this range of validity if the resistance is determined from testing.
+$^{d}$ The conditions should be fulfilled when sufficient deformation capacity of the connection is required. When these conditions are not fulfilled it should be proved that the deformation capacity will be provided by other parts of the structure.
 
 **NOTE 1** According to Table 10.2, the resistance of blind rivets loaded in shear and the pull-through, pull-out and tensile resistance of blind rivets loaded in tension is determined by testing unless further information is provided by the National Annex.
 
 **Table 10.3 — Design values of the resistances of self-tapping screws** *(PDF 123, печатная с. 119)*
 
-![[images/en1993_3_tab103.png]]
+| Provision | Resistance / condition |
+|---|---|
+| **Screws loaded in shear:** $^{a}$ | |
+| Bearing resistance: | $F_{b,Rd} = \dfrac{\alpha_{sc} d t_I f_{u,I}}{\gamma_{M2}}$ |
+| where $\alpha_{sc}$ is given by the following: | |
+| — if $t_I = t_{II}$: | $\alpha_{sc} = \alpha_1 = 3{,}2\sqrt{t_I/d}$ &nbsp; but &nbsp; $\alpha_{sc} \le 1{,}7$ |
+| — if $t_{II} \ge 2{,}5 t_I$: | $\alpha_{sc} = \alpha_{2,5} = 1{,}7$ |
+| — if $t_I < t_{II} < 2{,}5 t_I$: | $\alpha_{sc} = \left(\alpha_1 + \dfrac{1}{1{,}5}(\alpha_{2,5} - \alpha_1)\left(\dfrac{t_{II}}{t_I} - 1\right)\right)\left(\dfrac{t_I + t_{II}}{2 t_I}\right)$ &nbsp; but &nbsp; $\alpha_{sc} \le \alpha_{2,5} = 1{,}7$ |
+| Net-section resistance: | $F_{n,Rd} = \min\left(\dfrac{A_{net,I} f_{u,I}}{\gamma_{M2}}; \dfrac{A_{net,II} f_{u,II}}{\gamma_{M2}}\right)$ |
+| Shear resistance: | The shear resistance $F_{v,Rk}$ or $F_{v,Rd}$ is to be determined by testing and $F_{v,Rd} = \dfrac{F_{v,Rk}}{\gamma_{M2}}$ |
+| Conditions: $^{d}$ | $F_{v,Rd} \ge 1{,}2 F_{b,Rd}$ or $\sum F_{v,Rd} \ge 1{,}2 F_{n,Rd}$ |
+| **Screws loaded in tension:** $^{a}$ | |
+| Pull-through resistance: $^{b}$ | |
+| — for static loads: | $F_{p,Rd} = \dfrac{d_w t_I f_{u,I}}{\gamma_{M2}}$ |
+| — for screws subject to wind loads or a combination of wind loads and static loads: | $F_{p,Rd} = \dfrac{0{,}67 d_w t_I f_{u,I}}{\gamma_{M2}}$ |
+| Pull-out resistance: | |
+| — if $t_{II}/s < 1$: | $F_{o,Rd} = \dfrac{0{,}45 d t_{II} f_{u,II}}{\gamma_{M2}}$ |
+| — if $t_{II}/s \ge 1$: | $F_{o,Rd} = \dfrac{0{,}65 d t_{II} f_{u,II}}{\gamma_{M2}}$ |
+| Tensile resistance: | The tensile resistance $F_{t,Rk}$ or $F_{t,Rd}$ is to be determined by testing. |
+| Conditions: $^{d}$ | $F_{t,Rd} \ge F_{p,Rd}$ or $F_{t,Rd} \ge F_{o,Rd}$ |
+| **Range of validity:** $^{c}$ | |
+| Generally: | $e_1 \ge 3 d$; $e_2 \ge 1{,}5 d$; $p_1 \ge 3 d$; $p_2 \ge 3 d$<br>$3{,}0\ \text{mm} \le d \le 8{,}0\ \text{mm}$; $f_u \le 550\ \text{N/mm}^2$ |
+| For tension: | $0{,}5\ \text{mm} \le t_I \le 1{,}5\ \text{mm}$ and $t_{II} \ge 0{,}9\ \text{mm}$ |
+
+$^{a}$ It is assumed that the thinnest sheet is adjacent to the head of the screw, i.e. $t_I \le t_{II}$. Otherwise $t_I = t_{II}$ should be assumed in design.
+$^{b}$ These values assume that the washer has sufficient rigidity to prevent it from being deformed appreciably and/or pulled over the head of the fastener.
+$^{c}$ Self-tapping screws may be used beyond this range of validity if the resistance is determined from testing.
+$^{d}$ The conditions should be fulfilled when sufficient deformation capacity of the connection is required. When these conditions are not fulfilled it should be proved that the deformation capacity will be provided by other parts of the structure.
 
 **NOTE 2** According to Table 10.3, the resistance of self-tapping screws loaded in shear and the tensile resistance of self-tapping screws loaded in tension is determined by testing unless further information is provided by the National Annex.
 
 **Table 10.4 — Design values of the resistances of cartridge-fired pins** *(PDF 124, печатная с. 120)*
 
-![[images/en1993_3_tab104.png]]
+| Provision | Resistance / condition |
+|---|---|
+| **Pins loaded in shear:** | |
+| Bearing resistance: | $F_{b,Rd} = \dfrac{3{,}2 d t_I f_{u,I}}{\gamma_{M2}}$ |
+| Net-section resistance: | $F_{n,Rd} = \min\left(\dfrac{A_{net,I} f_{u,I}}{\gamma_{M2}}; \dfrac{A_{net,II} f_{u,II}}{\gamma_{M2}}\right)$ |
+| Shear resistance: | The shear resistance $F_{v,Rk}$ or $F_{v,Rd}$ is to be determined by testing and $F_{v,Rd} = \dfrac{F_{v,Rk}}{\gamma_{M2}}$ |
+| Conditions: $^{c}$ | $F_{v,Rd} \ge 1{,}5 F_{b,Rd}$ or $\sum F_{v,Rd} \ge 1{,}5 F_{n,Rd}$ |
+| **Pins loaded in tension:** | |
+| Pull-through resistance: $^{a}$ | |
+| — for static loads: | $F_{p,Rd} = \dfrac{d_w t_I f_{u,I}}{\gamma_{M2}}$ |
+| — for wind loads or a combination of wind loads and static loads: | $F_{p,Rd} = \dfrac{0{,}5 d_w t_I f_{u,I}}{\gamma_{M2}}$ |
+| Pull-out resistance: | The pull-out resistance $F_{o,Rk}$ or $F_{o,Rd}$ is to be determined by testing |
+| Tensile resistance: | Tensile resistance $F_{t,Rk}$ or $F_{t,Rd}$ is to be determined by testing |
+| Conditions: $^{c}$ | $F_{o,Rd} \ge F_{p,Rd}$ or $F_{t,Rd} \ge F_{o,Rd}$ |
+| **Range of validity:** $^{b}$ | |
+| Generally: | $e_1 \ge 4{,}5 d$; $e_2 \ge 4{,}5 d$; $p_1 \ge 4{,}5 d$; $p_2 \ge 4{,}5 d$; $f_u \le 550\ \text{N/mm}^2$<br>$3{,}7\ \text{mm} \le d \le 6{,}0\ \text{mm}$<br>for $d = 3{,}7\ \text{mm}$: $t_{II} \ge 4{,}0\ \text{mm}$<br>for $d = 4{,}5\ \text{mm}$: $t_{II} \ge 6{,}0\ \text{mm}$<br>for $d = 5{,}2\ \text{mm}$: $t_{II} \ge 8{,}0\ \text{mm}$ |
+| For tension: | $0{,}5\ \text{mm} \le t_I \le 1{,}5\ \text{mm}$; $t_{II} \ge 6{,}0\ \text{mm}$ |
+
+$^{a}$ These values assume that the washer has sufficient rigidity to prevent it from being deformed appreciably and/or pulled over the head of the fastener.
+$^{b}$ Cartridge-fired pins may be used beyond this range of validity if the resistance is determined from testing.
+$^{c}$ The conditions should be fulfilled when sufficient deformation capacity of the connection is required. When these conditions are not fulfilled it should be proved that the deformation capacity will be provided by other parts of the structure.
 
 **NOTE 3** According to Table 10.4, the resistance of cartridge-fired pins loaded in shear and the pull-out and the tensile resistance of cartridge-fired pins loaded in tension is determined by testing unless further information is provided by the National Annex.
 
 **Table 10.5 — Design values of the resistances of bolts** *(PDF 125, печатная с. 121)*
 
-![[images/en1993_3_tab105.png]]
+| Provision | Resistance / condition |
+|---|---|
+| **Bolts loaded in shear:** $^{a}$ | |
+| Bearing resistance: $^{b}$ | $F_{b,Rd} = \min\left(\dfrac{2{,}5 \alpha_b k_{tI} d t_I f_{u,I}}{\gamma_{M2}}; \dfrac{2{,}5 \alpha_b k_{tII} d t_{II} f_{u,II}}{\gamma_{M2}}\right)$ |
+| with: | $\alpha_b$ is the smaller of 1,0 or $e_1/(3d)$;<br>$k_{tI} = (0{,}8 t_I + 1{,}5)/2{,}5$ for $0{,}75\ \text{mm} \le t_I \le 1{,}25\ \text{mm}$;<br>$k_{tI} = 1{,}0$ for $t_I > 1{,}25\ \text{mm}$<br>$k_{tII} = (0{,}8 t_{II} + 1{,}5)/2{,}5$ for $0{,}75\ \text{mm} \le t_{II} \le 1{,}25\ \text{mm}$;<br>$k_{tII} = 1{,}0$ for $t_{II} > 1{,}25\ \text{mm}$ |
+| Net-section resistance: | $F_{n,Rd} = \min\left(\dfrac{A_{net,I} f_{u,I}}{\gamma_{M2}}; \dfrac{A_{net,II} f_{u,II}}{\gamma_{M2}}\right)\cdot\left(1 + 3k_{num}\left(\dfrac{d_0}{u} - 0{,}3\right)\right)$ &nbsp; but &nbsp; $\left(1 + 3k_{num}\left(\dfrac{d_0}{u} - 0{,}3\right)\right) \le 1$ |
+| with: | $k_{num} =$ [number of bolts at the cross-section]/[total number of bolts in the connection]<br>$u = 2 e_2$ but $u \le p_2$ |
+| Shear resistance: | — for strength grades 4.6, 5.6 and 8.8: $F_{v,Rd} = \dfrac{0{,}6 A_s f_{ub}}{\gamma_{M2}}$<br>— for strength grades 4.8, 5.8, 6.8 and 10.9: $F_{v,Rd} = \dfrac{0{,}5 A_s f_{ub}}{\gamma_{M2}}$ |
+| Conditions: $^{c}$ | $F_{v,Rd} \ge 1{,}2 F_{b,Rd}$ or $\sum F_{v,Rd} \ge 1{,}2 F_{n,Rd}$ |
+| **Bolts loaded in tension:** $^{a}$ | |
+| Pull-through resistance: | The pull-through resistance $F_{p,Rk}$ or $F_{p,Rd}$ is to be determined by testing. |
+| Pull-out resistance: | The pull-out resistance $F_{o,Rk}$ or $F_{o,Rd}$ is to be determined by testing. |
+| Tensile resistance: | $F_{t,Rd} = \dfrac{0{,}9 A_s f_{ub}}{\gamma_{M2}}$ |
+| Conditions: $^{c}$ | $F_{t,Rd} \ge F_{p,Rd}$ or $F_{t,Rd} \ge F_{o,Rd}$ |
+| **Range of validity:** $^{b}$ | |
+| | $e_1 \ge 1{,}0 d_o$; $p_1 \ge 3 d_o$; $0{,}75\ \text{mm} \le t \le 4\ \text{mm}$; Minimum bolt size: M 6<br>$e_2 \ge 1{,}5 d_o$; $p_2 \ge 3 d_o$; Strength grades: 4.6 - 10.9; $f_u \le 550\ \text{N/mm}^2$ |
+
+$^{a}$ For thicknesses greater than or equal to 3 mm the rules for bolts in EN 1993-1-8 may be used as an alternative. For thicknesses greater than 4 mm the rules for bolts in EN 1993-1-8 should be used.
+$^{b}$ Bolts may be used beyond this range of validity if the resistance is determined from testing.
+$^{c}$ The conditions should be fulfilled when sufficient deformation capacity of the connection is required. When these conditions are not fulfilled it should be proved that the deformation capacity will be provided by other parts of the structure.
 
 **NOTE 4** According to Table 10.5, the pull-out and the tensile resistance of bolts loaded in tension is determined by testing unless further information is provided by the National Annex.
 
@@ -195,7 +288,16 @@ The end and edge distances $e_1$ and $e_2$ and the spacings $p_1$ and $p_2$ are 
 
 **Table 10.6 — Design values of the resistances of spot welds** *(PDF 126, печатная с. 122)*
 
-![[images/en1993_3_tab106.png]]
+| Provision | Resistance / condition |
+|---|---|
+| **Spot welds loaded in shear:** | |
+| Tearing and bearing resistance: | — if $t \le t_1 \le 2{,}5 t$:<br>$F_{tb,Rd} = \dfrac{2{,}7 \sqrt{t} d_s f_u}{\gamma_{M2}}$ &nbsp; with: $t$ in [mm]<br>— if $t_1 > 2{,}5 t$:<br>$F_{tb,Rd} = \dfrac{2{,}7 \sqrt{t} d_s f_u}{\gamma_{M2}}$ &nbsp; but &nbsp; $F_{tb,Rd} \le \dfrac{0{,}7 d_s^2 f_u}{\gamma_{M2}}$ &nbsp; and &nbsp; $F_{tb,Rd} = \dfrac{3{,}1 t d_s f_u}{\gamma_{M2}}$ |
+| End resistance: | $F_{e,Rd} = \dfrac{1{,}4 t e_1 f_u}{\gamma_{M2}}$ |
+| Net section resistance: | $F_{n,Rd} = \dfrac{A_{net} f_u}{\gamma_{M2}}$ |
+| Shear resistance: | $F_{v,Rd} = \dfrac{\pi(d_s^2/4) f_u}{\gamma_{M2}}$ |
+| Conditions: | $F_{v,Rd} \ge 1{,}25 F_{tb,Rd}$ or $F_{v,Rd} \ge 1{,}25 F_{e,Rd}$ or $\sum F_{v,Rd} \ge 1{,}25 F_{n,Rd}$ |
+| **Range of validity:** | |
+| | $2 d_s \le e_1 \le 6 d_s$; $3 d_s \le p_1 \le 8 d_s$<br>$e_2 \le 4 d_s$; $3 d_s \le p_2 \le 6 d_s$ |
 
 (6) The interface diameter $d_s$ of a spot weld should be determined from Formulae (10.4) and (10.5):
 
@@ -342,7 +444,15 @@ $$ d_p = d_{as} - 2\,t \tag{10.18} $$
 
 **Table 10.7 — Arc spot welds** *(PDF 131, печатная с. 127)*
 
-![[images/en1993_3_tab107.png]]
+| Case | Scheme | Thickness |
+|---|---|---|
+| Single connected sheet | ![[images/en1993_3_sch107_r1.png]] | $\sum t = t$ |
+| Two connected sheets | ![[images/en1993_3_sch107_r2.png]] | $\sum t = t_1 + t_2$ |
+| Single connected sheet with weld washers | ![[images/en1993_3_sch107_r3.png]] | $\sum t = t$ |
+
+**Key**
+
+1 Weld washer
 
 (9) The design value of the shear resistance $F_{w,Rd}$ of an elongated arc spot weld should be determined from Formula (10.19):
 

@@ -325,7 +325,11 @@ $\gamma_{Mi}$ is the partial factor for the ultimate limit state.
 
 **Table A.3 — Test set-up for single span tests** *(PDF 191, печатная с. 187)*
 
-![[images/en1993_3_tabA3.png]]
+| Case | Scheme |
+|---|---|
+| (a) Uniformly distributed loading and an example of alternative equivalent line loads | ![[images/en1993_3_schA3_a.png]] |
+| (b) Distributed loading applied by an airbag (alternatively by a vacuum test rig) | ![[images/en1993_3_schA3_b.png]]<br>**Key**<br>1 Transverse tie |
+| (c) Example of support arrangements to prevent distortion | ![[images/en1993_3_schA3_c.png]] |
 
 #### A.5.3 Double span test
 
@@ -365,7 +369,11 @@ The influence of the permanent load should be added when calculating the value o
 
 **Table A.4 — Test set-up for internal support test** *(PDF 194, печатная с. 190)*
 
-![[images/en1993_3_tabA4.png]]
+| Case | Scheme |
+|---|---|
+| (a) Internal support under gravity loading | ![[images/en1993_3_schA4_a.png]] |
+| (b) Internal support under uplift loading | ![[images/en1993_3_schA4_b.png]] |
+| (c) Internal support with loading applied to tension flange (geometry of the contact area at the point of laod introduction into the lower flange corresponding to the geometry of fastener) | ![[images/en1993_3_schA4_c.png]] |
 
 ![[images/en1993_3_figA6.png]]
 
@@ -478,7 +486,16 @@ For each nominal thickness, at least two specimens shall be tested.
 
 **Table A.5 — Assessment criteria for walkability** *(PDF 198, печатная с. 194)*
 
-![[images/en1993_3_tabA5.png]]
+| Type of loading | Loading pattern | Loading $F_{min}$ [kN] | Assessment criterion |
+|---|---|---|---|
+| Edge loading<br>Outermost completely formed rib in direction of lay | ![[images/en1993_3_schA5_edge1.png]] | 1,2 | significant permanent deformation |
+| Edge loading | ![[images/en1993_3_schA5_edge1.png]] | 1,5 | failure load $^{a}$ |
+| Edge loading | ![[images/en1993_3_schA5_edge2.png]] | 2,0 | sudden failure without significant overall deformation |
+| Central loading | ![[images/en1993_3_schA5_central.png]] | 2,0 | failure load $^{b}$ |
+
+$^{a}$ Assessment criteria $F_{min} \le 1{,}5$ kN has to be applied to the first load peak.
+
+$^{b}$ After a decrease in load following the first load peak, membrane effects may lead to a subsequent increase in load. Assessment criteria may be applied to the second load peak, provided that the additional criterion $F_{min} \ge 1{,}5$ kN is satisfied at the first load peak.
 
 (2) The test sheeting should be placed on flat rails with a width of 40 mm. The overhang of the sheeting should be chosen between $h$ and $2h$. For edge loading, representative of walkability during installation, A.5.1(3) does not apply. For central loading, the use of the test accessories acc. to A.5.1(3) may be applied at supports and third points of the span.
 

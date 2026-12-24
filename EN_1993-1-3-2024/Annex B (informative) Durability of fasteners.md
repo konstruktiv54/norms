@@ -14,7 +14,48 @@
 
 **Table B.1 — Fastener material in relation to corrosion environment (sheeting material only given for information). Only the risk of corrosion is considered. Classification of environments according to EN ISO 12944-2** *(PDF 208, печатная с. 204)*
 
-![[images/en1993_3_tabB1.png]]
+| Classification of environment | Sheet material | Aluminium | Electro-galvanized steel. Coat thickness $\ge 8$ μm | Hot-dip zinc coated steel $^{b}$. Coat thickness $> 45$ μm | Stainless steel $^{d}$ | Monel $^{a}$ |
+|---|---|---|---|---|---|---|
+| C1 | A, B, C | X | X | X | See EN 1993-1-4 | X |
+| C1 | D, E, S | X | X | X | See EN 1993-1-4 | X |
+| C2 | A | X | – | X | See EN 1993-1-4 | X |
+| C2 | C, D, E | X | – | X | See EN 1993-1-4 | X |
+| C2 | S | X | – | X | See EN 1993-1-4 | X |
+| C3 | A | X | – | X | See EN 1993-1-4 | X |
+| C3 | C, E | X | – | X | See EN 1993-1-4 | – |
+| C3 | D | X | – | X | See EN 1993-1-4 | X |
+| C3 | S | – | – | X | See EN 1993-1-4 | X |
+| C4 | A | X | – | (X)$^{c}$ | See EN 1993-1-4 | – |
+| C4 | D | – | – | X | See EN 1993-1-4 | – |
+| C4 | E | X | – | X | See EN 1993-1-4 | – |
+| C4 | S | – | – | X | See EN 1993-1-4 | X |
+| C5-I | A | X | – | – | See EN 1993-1-4 | – |
+| C5-I | D$^{f}$ | – | – | X | See EN 1993-1-4 | – |
+| C5-I | S | – | – | – | See EN 1993-1-4 | – |
+| C5-M | A | X | – | – | See EN 1993-1-4 | – |
+| C5-M | D$^{f}$ | – | – | X | See EN 1993-1-4 | – |
+| C5-M | S | – | – | – | See EN 1993-1-4 | – |
+
+**Key**
+
+A = Aluminium irrespective of surface finish
+B = Un-coated steel sheet
+C = Hot-dip zinc coated (Z275) or aluzink coated (AZ150) steel sheet
+D = Hot-dip zinc coated steel sheet + coating of paint or plastics
+E = Aluzink coated (AZ185) steel sheet
+S = Stainless steel
+X = Type of material recommended from a corrosion standpoint
+(X) = Type of material recommended from a corrosion standpoint under the specified condition only
+- = Type of material not recommended from a corrosion standpoint
+
+**NOTE** Fasteners of carbon steel without coating can be used in corrosion classification class C1.
+
+$^{a}$ Refers to rivets only.
+$^{b}$ Refers to screws and nuts only.
+$^{c}$ Insulating washer, of material resistant to ageing, between sheeting and fastener.
+$^{d}$ Stainless steel EN 10088.
+$^{e}$ Risk of discoloration.
+$^{f}$ Always check with sheet supplier.
 
 **Table B.2 — Atmospheric corrosivity categories according to EN ISO 12944-2 and examples of typical environments** *(PDF 209, печатная с. 205)*
 

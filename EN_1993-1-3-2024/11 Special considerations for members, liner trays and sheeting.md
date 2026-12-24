@@ -36,7 +36,13 @@
 
 **Table 11.1 — Modelling laterally braced members rotationally restrained by sheeting, liner trays or sandwich panels** *(PDF 134, печатная с. 130)*
 
-![[images/en1993_3_tab111.png]]
+| Case | Scheme |
+|---|---|
+| a) Z- and C-section purlin with upper flange connected to sheeting, liner trays or sandwich panels<br>(left: Gravity loading; right: Uplift loading) | ![[images/en1993_3_sch111_a.png]] |
+| b) Total deformation decomposed into two parts<br>In-plane bending + torsion and lateral bending | ![[images/en1993_3_sch111_b.png]] |
+| c) Model of laterally braced purlin with rotational spring stiffness $C_D$ from sheeting, liner trays or sandwich panels | ![[images/en1993_3_sch111_c.png]] |
+| d) Simplified model with the rotational spring stiffness $C_D$ replaced by a lateral spring with stiffness $K$ | ![[images/en1993_3_sch111_d.png]] |
+| e) Free flange of purlin, modelled as a member on an elastic foundation under lateral loading, representing the effects of torsion and lateral bending (including cross-section distortion) | ![[images/en1993_3_sch111_e.png]] |
 
 #### 11.1.3 Design criteria
 
@@ -150,7 +156,32 @@ $$ q_{h,Ed} = k_h\,q_{Ed} \tag{11.5} $$
 
 **Table 11.2 — Conversion of torsion and lateral bending effects into an equivalent lateral load $k_h q_{Ed}$** *(PDF 139, печатная с. 135)*
 
-![[images/en1993_3_tab112.png]]
+| Case | Scheme and formula |
+|---|---|
+| $k_{h0}$ coefficient for lateral load on free flange<br>($k_{h0}$ corresponds to loading applied at the shear centre) | |
+| (a) Point-symmetric Z-section | ![[images/en1993_3_sch112_top_a.png]]<br>$k_{h0} = \dfrac{h_w t\left(b_f^2 + 2c_1 b_f - 2c_1^2 b_f/h_w\right)}{4 I_{y'}}$ |
+| (b) Z-, C- or $\Sigma$-sections | ![[images/en1993_3_sch112_top_b.png]]<br>$k_{h0} = \dfrac{I_{yz'} g_s}{I_{y'} h_w}$ |
+| **Equivalent lateral load factor $k_h$** | |
+| (a) Gravity loading — Z-, C- or $\Sigma$-sections | ![[images/en1993_3_sch112_gravity.png]]<br>$k_h = k_{h0}$ (left); &nbsp; $k_h = k_{h0} + a_s/h_w$ (middle); &nbsp; $k_h = k_{h0} + a_s/h_w^{***}$ (right) |
+| (b) Uplift loading — Z-, C- or $\Sigma$-sections | ![[images/en1993_3_sch112_uplift.png]]<br>$k_h = k_{h0} - a_s/h_w^{*}$ (left); &nbsp; $k_h = k_{h0} + a_s/h_w^{**}$ (middle); &nbsp; $k_h = k_{h0} + a_s/h_w^{**}$ (right) |
+
+with:
+
+$g_s$ is the distance from the loaded flange to the shear centre (measured in $z'$-direction)
+
+$a_s$ is the distance from the load $q_{Ed}$ to the shear centre (measured in $y'$-direction)
+
+$I'$ is the moment of inertia of the cross-section about the relevant $y'$-$y'$ or $z'$-$z'$ axis
+
+\* If $a_s/h_w > k_{h0}$ then the load $k_h q_{Ed}$ is acting in the opposite direction.
+
+\*\* The position of the load $q_{Ed}$ is limited to locations between the edges of the top flange.
+
+\*\*\* If the shear centre is located to the right of the load $q_{Ed}$ then the equivalent lateral load is acting in the opposite direction.
+
+**Key**
+
+1 shear centre
 
 (5) The lateral bending moment $M_{fz',Ed}$ may be determined from Formula (11.6), except for a member with the free flange in tension, where, due to the positive influence of flange curling and second-order effects, the lateral bending moment $M_{fz',Ed}$ may be taken equal to zero:
 
@@ -180,7 +211,17 @@ Alternatively, the theory of memberon an elastic Winkler foundation may be used 
 
 **Table 11.3 — Values of initial bending moment $M_{0,fz',Ed}$ and correction factor $\kappa_R$ (range of validity limited to $k_{ss} \le 40$)** *(PDF 140, печатная с. 136)*
 
-![[images/en1993_3_tab113.png]]
+| System | Location | $M_{0,fz',Ed}$ | $\kappa_R$ |
+|---|---|---|---|
+| ![[images/en1993_3_sch113_r1.png]] | m | $\dfrac{1}{8}\,q_{h,Ed} L_a^2$ | $\kappa_R = \dfrac{1 - 0{,}0225\,k_{ss}}{1 + 1{,}013\,k_{ss}}$ |
+| ![[images/en1993_3_sch113_r2.png]] | m | $\dfrac{9}{128}\,q_{h,Ed} L_a^2$ | $\kappa_R = \dfrac{1 - 0{,}0141\,k_{ss}}{1 + 0{,}416\,k_{ss}}$ |
+| ![[images/en1993_3_sch113_r2.png]] | e | $-\dfrac{1}{8}\,q_{h,Ed} L_a^2$ | $\kappa_R = \dfrac{1 + 0{,}0314\,k_{ss}}{1 + 0{,}396\,k_{ss}}$ |
+| ![[images/en1993_3_sch113_r3.png]] | m | $\dfrac{1}{24}\,q_{h,Ed} L_a^2$ | $\kappa_R = \dfrac{1 - 0{,}0125\,k_{ss}}{1 + 0{,}198\,k_{ss}}$ |
+| ![[images/en1993_3_sch113_r3.png]] | e | $-\dfrac{1}{12}\,q_{h,Ed} L_a^2$ | $\kappa_R = \dfrac{1 + 0{,}0178\,k_{ss}}{1 + 0{,}191\,k_{ss}}$ |
+
+**Key**
+
+1 anti-sag bar or support
 
 ##### 11.1.4.2 Buckling resistance of the free flange
 
@@ -260,11 +301,28 @@ In overlapped or sleeved connections, the buckling length of the free flange sho
 
 **Table 11.4 — Coefficients $\eta_i$ for gravity loading with 0, 1, 2, 3 or 4 anti-sag bars** *(PDF 143, печатная с. 139)*
 
-![[images/en1993_3_tab114.png]]
+| Location | Number of anti-sag bars | $\eta_1$ | $\eta_2$ | $\eta_3$ | $\eta_4$ |
+|---|---|---|---|---|---|
+| End span | 0 | 0,414 | 1,72 | 1,11 | −0,178 |
+| Intermediate span | 0 | 0,657 | 8,17 | 2,22 | −0,107 |
+| End span | 1 | 0,515 | 1,26 | 0,868 | −0,242 |
+| Intermediate span | 1 | 0,596 | 2,33 | 1,15 | −0,192 |
+| End and intermediate span | 2 | 0,596 | 2,33 | 1,15 | −0,192 |
+| End and intermediate span | 3 and 4 | 0,694 | 5,45 | 1,27 | −0,168 |
 
 **Table 11.5 — Coefficients $\eta_i$ for uplift loading with 0, 1, 2, 3 or 4 anti-sag bars** *(PDF 143, печатная с. 139)*
 
-![[images/en1993_3_tab115.png]]
+| Location | Number of anti-sag bars | $\eta_1$ | $\eta_2$ | $\eta_3$ | $\eta_4$ |
+|---|---|---|---|---|---|
+| Simple span | 0 | 0,694 | 5,45 | 1,27 | −0,168 |
+| End span | 0 | 0,515 | 1,26 | 0,868 | −0,242 |
+| Intermediate span | 0 | 0,306 | 0,232 | 0,742 | −0,279 |
+| Simple and end spans | 1 | 0,800 | 6,75 | 1,49 | −0,155 |
+| Intermediate span | 1 | 0,515 | 1,26 | 0,868 | −0,242 |
+| Simple span | 2 | 0,902 | 8,55 | 2,18 | −0,111 |
+| End and intermediate spans | 2 | 0,800 | 6,75 | 1,49 | −0,155 |
+| Simple and end spans | 3 and 4 | 0,902 | 8,55 | 2,18 | −0,111 |
+| Intermediate span | 3 and 4 | 0,800 | 6,75 | 1,49 | −0,155 |
 
 #### 11.1.5 Lateral spring stiffness provided to the free flange of a member
 
@@ -328,7 +386,20 @@ $h_d$ is the developed length of the member web, measured between the midlines o
 
 **Table 11.6 — Shear force and tensile force in the fastener** *(PDF 146, печатная с. 142)*
 
-![[images/en1993_3_tab116.png]]
+| Member and loading | Shear force per unit length $q_s$ | Tensile force per unit length $q_t$ |
+|---|---|---|
+| Z-member, gravity loading | $(1 + \xi)\,k_h q_{Ed}$<br>may be taken as 0 | $0$ |
+| Z-member, uplift loading | $(1 + \xi)\,k_h q_{Ed}$ | $\left\vert \xi\,k_h q_{Ed}\,h/a_{fp} \right\vert + q_{Ed}$<br>with $(a_{fp} \cong b/2)$ |
+| C-member, gravity loading | $(1 - \xi)\,k_h q_{Ed}$ | $\xi\,k_h q_{Ed}\,h/a_{fp}$ |
+| C-member, uplift loading | $(1 - \xi)\,k_h q_{Ed}$ | $\xi\,k_h q_{Ed}\,h/(b - a_{fp}) + q_{Ed}$ |
+
+with
+
+$\xi$ &nbsp; factor according to (4)
+
+$k_h$ &nbsp; equivalent lateral load factor according to Table 11.2
+
+$a_{fp}$ &nbsp; see Figure 11.5
 
 (2) The fasteners fixing the member to the supports should be checked for the reaction force $R_w$ in the plane of the web and the transverse reaction forces $F_{R1}$ and $F_{R2}$ in the planes of the flanges, see Figure 11.6. The forces $F_{R1}$ and $F_{R2}$ may be calculated using Table 11.7. The force $F_{R2}$ should also include loads parallel to the roof for sloped roofs. $F_{R2}$ should be transferred from the sheeting to the top flange of the member and further down on to the rafter (main beam) through the member/rafter connection (e.g. support cleat). The reaction forces at an inner support of a continuous member may be taken as 2,2 times the values given in Table 11.7.
 
@@ -342,7 +413,20 @@ $h_d$ is the developed length of the member web, measured between the midlines o
 
 **Table 11.7 — Reaction force at support for simply supported members** *(PDF 147, печатная с. 143)*
 
-![[images/en1993_3_tab117.png]]
+| Member and loading | Reaction force on bottom flange $F_{R1}$ | Reaction force on top flange $F_{R2}$ |
+|---|---|---|
+| Z-member, gravity loading | $(1 - \zeta)\,k_h q_{Ed} L/2$ | $(1 + \zeta)\,k_h q_{Ed} L/2$ |
+| Z-member, uplift loading | $-(1 - \zeta)\,k_h q_{Ed} L/2$ | $-(1 + \zeta)\,k_h q_{Ed} L/2$ |
+| C-member, gravity loading | $(1 - \zeta)\,k_h q_{Ed} L/2$ | $-(1 - \zeta)\,k_h q_{Ed} L/2$ |
+| C-member, uplift loading | $-(1 - \zeta)\,k_h q_{Ed} L/2$ | $(1 - \zeta)\,k_h q_{Ed} L/2$ |
+
+with
+
+$\zeta$ &nbsp; factor according to (3)
+
+$k_h$ &nbsp; equivalent lateral load factor according to Table 11.2
+
+$L$ &nbsp; member length
 
 $$ \zeta = 1 - \sqrt[3]{\kappa_R^2} \tag{11.21} $$
 
@@ -376,7 +460,14 @@ $$ \xi = 0,67\,\zeta \tag{11.22} $$
 
 **Table 11.8 — Range of validity of provisions in 11.2.2** *(PDF 148, печатная с. 144)*
 
-![[images/en1993_3_tab118.png]]
+| Range of validity |
+|---|
+| $0{,}75\ \text{mm} \le t_{nom} \le 1{,}5\ \text{mm}$ |
+| $30\ \text{mm} \le b_f \le 60\ \text{mm}$ |
+| $60\ \text{mm} \le h \le 200\ \text{mm}$ |
+| $300\ \text{mm} \le b_{lt} \le 600\ \text{mm}$ |
+| $I_{lt,a}/b_{lt} \le 10\ \text{mm}^4/\text{mm}$ |
+| $p_{1,lt} \le 2000\ \text{mm}$ |
 
 (4) Alternatively, the bending moment resistance of a liner tray may be determined by testing, provided that it is ensured that the local behaviour of the liner tray is not affected by the testing equipment.
 
@@ -550,7 +641,18 @@ $F_{Ed.i}$ is the introduced load in the case of direct load distribution, see F
 
 **Table 11.9 — Load dispersal without intermediate load-distributing systems** *(PDF 156, печатная с. 152)*
 
-![[images/en1993_3_tab119.png]]
+| Distribution of load | Loaded rib $k_{ld,1}$ [%] | Adjacent rib $k_{ld,2}$ [%] |
+|---|---|---|
+| Both sides (intermediate rib) | $(352 - 0{,}8\,b_{rib})\left(\dfrac{x}{L_{span}} - 0{,}5\right)^2 + (12 + 0{,}2\,b_{rib})$ | $(44 - 0{,}1\,b_{rib})\left(1 - 4\left(\dfrac{x}{L_{span}} - 0{,}5\right)^2\right)$ |
+| One side (edge rib) | $(240 - 0{,}6\,b_{rib})\left(\dfrac{x}{L_{span}} - 0{,}5\right)^2 + (40 + 0{,}15\,b_{rib})$ | $(60 - 0{,}15\,b_{rib})\left(1 - 4\left(\dfrac{x}{L_{span}} - 0{,}5\right)^2\right)$ |
+
+where
+
+$L_{span}$ &nbsp; is the span of the profiled sheet;
+
+$x$ &nbsp; is the distance from the concentrated load to the adjacent support;
+
+$b_{rib}$ &nbsp; is the rib width, in [mm].
 
 #### 11.3.2 Perforated sheeting
 
@@ -644,11 +746,21 @@ g) the cover plate should be fastened to the top flanges of the trapezoidal or s
 
 **Table 11.10 — Openings in profiled sheets, fastening of cover plates to top flanges** *(PDF 159, печатная с. 155)*
 
-![[images/en1993_3_tab1110.png]]
+| Case | Scheme |
+|---|---|
+| **a) Small pitch of ribs**<br>Opening arranged almost centrally with respect to top flange;<br>Opening in profiled sheet: 300 mm × 300 mm;<br>Cover plate with circular opening. | ![[images/en1993_3_sch1110_a.png]] |
+| **b) Small pitch of ribs**<br>Opening arranged almost centrally with respect to bottom flange;<br>Opening in profiled sheet: 300 mm × 300 mm;<br>Cover plate with rectangular opening: 300 mm × 300 mm. | ![[images/en1993_3_sch1110_b.png]] |
+| **c) Large pitch of ribs**<br>Opening arranged almost centrally with respect to top flange:<br>Opening in profiled sheet: 300 mm × 300 mm;<br>Cover plate with circular hole. | ![[images/en1993_3_sch1110_c.png]] |
+| **d) Large pitch of ribs**<br>Opening arranged almost centrally with respect to bottom flange;<br>Opening in profiled sheet: 125 mm × 125 mm (design to be based on a rectangular opening in the cover plate of 300 mm × 300 mm). | ![[images/en1993_3_sch1110_d.png]] |
 
 **Table 11.11 — Load amplification factor $\alpha_{per}$ in the case of openings in the laying area** *(PDF 160, печатная с. 156)*
 
-![[images/en1993_3_tab1111.png]]
+| Diameter of opening $d_{per}$ [mm] | Load amplification factor $^{a}$ $\alpha_{per}$ |
+|---|---|
+| $\le 200$ | 1,5 |
+| 300 | 2,5 |
+
+$^{a}$ For diameters of the opening between 200 mm and 300 mm, the value $\alpha_{per}$ may be linearly interpolated.
 
 #### 11.3.4 Trapezoidal sheeting with overlap at support
 
@@ -660,7 +772,12 @@ g) the cover plate should be fastened to the top flanges of the trapezoidal or s
 
 **Table 11.12 — Static scheme of overlapping sheeting** *(PDF 160, печатная с. 156)*
 
-![[images/en1993_3_tab1112.png]]
+| Clause | Overlapping system | Scheme |
+|---|---|---|
+| 11.3.4.2 | Single overlap with cantilevered lower sheeting<br>**SOL-L** | ![[images/en1993_3_sch1112_r1.png]] |
+| 11.3.4.3 | Single overlap with cantilevered upper sheeting<br>**SOL-U** | ![[images/en1993_3_sch1112_r2.png]] |
+| 11.3.4.4 | Double overlap<br>**DOL** | ![[images/en1993_3_sch1112_r3.png]] |
+| 11.3.4.5 | Continuous sheeting reinforced above the support<br>**CR** | ![[images/en1993_3_sch1112_r4.png]] |
 
 (2) For profiled sheeting thicker than 1,0 mm, depending on the cross-section (e.g. steep webs, $\phi >$ 75°, and flat trough, see Figure 11.16) flat sheets may be inserted between the bottom flanges in the area of the support to promote contact and load sharing at the overlap (see EN 1090-4).
 
@@ -718,7 +835,10 @@ The spring stiffness in Formula (11.36) refers to a single flange. If two flange
 
 **Table 11.13 — Arrangement of fasteners at support and coefficient $k_{ol}$** *(PDF 162, печатная с. 158)*
 
-![[images/en1993_3_tab1113.png]]
+| Scheme | Conditions |
+|---|---|
+| ![[images/en1993_3_sch1113_left.png]] | $e_1 \ge b_p$, $e_2 \ge 40\ \text{mm}$<br>$k_{ol} = 0{,}07$ |
+| ![[images/en1993_3_sch1113_right.png]] | $e_1 \ge b_p$,<br>$e_2 \ge 40\ \text{mm}$<br>$k_{ol} = 0{,}13$ |
 
 (5) The fasteners at the ends of the overlaps should be distributed over the depth of the web and fastened in the order indicated in Figure 11.18 (1,2,3,…); if needed, they may be arranged in two vertical rows.
 
@@ -962,13 +1082,25 @@ The sandwich panels should be placed perpendicular to the members.
 
 **Table 11.14 — Shear stiffness $k_v$ [kN/mm] of fastenings** *(PDF 169, печатная с. 165)*
 
-![[images/en1993_3_tab1114.png]]
+| Nominal thickness of inner face sheet | Steel grade: S 220GD | Steel grade: S 280GD | Steel grade: $\ge$ S 320GD |
+|---|---|---|---|
+| 0,40 mm | 1,6 | 1,9 | 2,0 |
+| 0,50 mm | 2,0 | 2,3 | 2,5 |
+| 0,63 mm | 2,4 | 2,9 | 3,1 |
+| 0,75 mm | 2,8 | 3,3 | 3,6 |
+
+**NOTE:** Linear interpolation is allowed with respect to the steel grade and the nominal thickness of the inner face sheet.
 
 (2) Table 11.14 may be applied within the ranges given in Table 11.15. The effect of the core material on the $k_v$ values may be neglected.
 
 **Table 11.15 — Application range of Table 11.14** *(PDF 169, печатная с. 165)*
 
-![[images/en1993_3_tab1115.png]]
+| Parameter | Application range |
+|---|---|
+| Nominal diameter $d$ of fasteners | $5{,}5\ \text{mm} \le d \le 8{,}0\ \text{mm}$ |
+| Total panel thickness $D$ | $D \ge 40\ \text{mm}$ |
+| Nominal thickness $t_{F2}$ of inner face sheet | $0{,}40\ \text{mm} \le t_{F2} \le 1{,}00\ \text{mm}$ |
+| Nominal thickness $t_{supp}$ of supporting structure | $1{,}50\ \text{mm} \le t_{supp}$ |
 
 #### 11.4.2 Rotational restraint of members
 
@@ -1092,7 +1224,38 @@ $C_{100}$ is a rotation coefficient provided in Table 11.16, representing the va
 
 **Table 11.16 — Rotation coefficient $C_{100}$ for trapezoidal steel sheeting** *(PDF 173, печатная с. 169)*
 
-![[images/en1993_3_tab1116.png]]
+| Positioning of sheeting: Positive $^{a}$ | Positioning of sheeting: Negative $^{a}$ | Sheet fastened through: Trough | Sheet fastened through: Crest | Pitch of fasteners: $e = b_{corr}$ | Pitch of fasteners: $e = 2b_{corr}$ | Washer diameter [mm] | $C_{100}$ [kNm/m] | $b_{u,max}$ [mm] |
+|---|---|---|---|---|---|---|---|---|
+| **For gravity loading:** | | | | | | | | |
+| × | | × | | × | | 22 | 5,2 | 40 |
+| × | | × | | | × | 22 | 3,1 | 40 |
+| | × | | × | × | | $K_a$ | 10,0 | 40 |
+| | × | | × | | × | $K_a$ | 5,2 | 40 |
+| | × | × | | × | | 22 | 3,1 | 120 |
+| | × | × | | | × | 22 | 2,0 | 120 |
+| **For uplift loading:** | | | | | | | | |
+| × | | × | | × | | 16 | 2,6 | 40 |
+| × | | × | | | × | 16 | 1,7 | 40 |
+
+**Key**
+
+$b_{corr}$ &nbsp; is the corrugation width;
+
+$b_u$ &nbsp; is the width of the sheeting flange which is fastened to the member.
+
+$K_a$ indicates a steel saddle washer with $t \ge 0{,}75$ mm, see below
+
+| Saddle washer | Sheet fastened |
+|---|---|
+| ![[images/en1993_3_sch1116_washer.png]] | **Sheet fastened:**<br>— through the trough:<br>![[images/en1993_3_sch1116_trough.png]]<br>— through the crest:<br>![[images/en1993_3_sch1116_crest.png]] |
+
+The values in this Table are valid for:
+
+— sheet fastener screws of diameter: $\Phi = 6{,}3$ mm;
+
+— steel washers of thickness: $t_w \ge 1{,}0$ mm.
+
+$^{a}$ The position of sheeting is positive when the narrow flange is in contact with the member and negative when the wide flange is in contact with the member.
 
 ##### 11.4.2.3 Rotational restraint provided by aluminium trapezoidal sheeting
 
@@ -1138,7 +1301,31 @@ $C_{100}$ is a rotation coefficient given in see Table 11.17, representing the v
 
 **Table 11.17 — Rotation coefficient $C_{100}$ for trapezoidal aluminium sheeting** *(PDF 175, печатная с. 171)*
 
-![[images/en1993_3_tab1117.png]]
+| Positioning of sheeting: Positive $^{a}$ | Positioning of sheeting: Negative $^{a}$ | Sheet fastened through: Trough | Sheet fastened through: Crest | Pitch of fasteners: $e = b_{corr}$ | Pitch of fasteners: $e = 2b_{corr}$ | Washer $\varnothing$ [mm] | Washer $t$ [mm] | $C_{100}$ [kNm/m] | $b_{corr,max}$ [mm] | $b_{u,max}$ [mm] |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **For gravity loading:** | | | | | | | | | | |
+| × | | × | | × | | 19 | $\ge 1{,}0$ | 7,0 | 124 | 35 |
+| × | | × | | | × | 19 | $\ge 1{,}0$ | 4,0 | 124 | 35 |
+| × | | | × | × | | 19 | $\ge 1{,}0$ | 3,2 | 200 | 35 |
+| × | | | × | | × | 19 | $\ge 1{,}0$ | 2,0 | 200 | 35 |
+| **For uplift loading:** | | | | | | | | | | |
+| | × | × | | | × | 19 | $\ge 1{,}0$ | 1,3 | 124 | 63 |
+| | × | | × | | × | $K_a$ | $\ge 0{,}75$ | 3,0 | 124 | 63 |
+| × | | × | | | × | 19 | $\ge 1{,}0$ | 4,1 | 124 | 20 |
+
+**Key**
+
+$b_{corr}$ &nbsp; is the corrugation width;
+
+$b_u$ &nbsp; is the width of the sheeting flange which is fastened to the member.
+
+$K_a$ indicates a steel saddle washer with $t \ge 0{,}75$ mm, see below
+
+| Saddle washer | Sheet fastened |
+|---|---|
+| ![[images/en1993_3_sch1116_washer.png]] | **Sheet fastened:**<br>— through the trough:<br>![[images/en1993_3_sch1116_trough.png]]<br>— through the crest:<br>![[images/en1993_3_sch1116_crest.png]] |
+
+$^{a}$ The position of sheeting is positive when the narrow flange is in contact with the member and negative when the wide flange is in contact with the member.
 
 ##### 11.4.2.4 Rotational restraint provided by steel liner trays
 
@@ -1178,11 +1365,36 @@ $k_{c1}$ and $k_{c2}$ are coefficients given in Table 11.18.
 
 **Table 11.18 — Coefficients $k_{c1}$ and $k_{c2}$** *(PDF 176, печатная с. 172)*
 
-![[images/en1993_3_tab1118.png]]
+| Core material | Geometry of outer face (at the head of fastener) | $k_{c1}$ [–] | $k_{c2}$ [mm²] |
+|---|---|---|---|
+| PUR/PIR and XPS/EPS | profiled $^{a}$ | 0,180 | 648 |
+| PUR/PIR and XPS/EPS | slightly profiled/flat | 0,142 | 511 |
+| Mineral wool | profiled $^{a}$ | 0,089 | 320 |
+| Mineral wool | slightly profiled/flat | 0,048 | 173 |
+
+$^{a}$ Depth of profiling $\ge 30$ mm.
 
 **Table 11.19 — Additional parameters and application range of the Formulae (11.82) to (11.84) and Table 11.18** *(PDF 177, печатная с. 173)*
 
-![[images/en1993_3_tab1119.png]]
+| Parameter | Value / range |
+|---|---|
+| **Parameters depending on the duration of loading [$t$]** | |
+| Core materials PUR/PIR and XPS/EPS, $t = 2\,000$ hours | $\varphi_{\theta,2000} = 1{,}29$ |
+| Core materials PUR/PIR and XPS/EPS, $t = 100\,000$ hours | $\varphi_{\theta,100000} = 1{,}83^{a}$ |
+| Core material mineral wool, $t = 2\,000$ hours | $\varphi_{\theta,2000} = 1{,}35$ |
+| Core material mineral wool, $t = 100\,000$ hours | $\varphi_{\theta,100000} = 2{,}31^{a}$ |
+| **Additional parameters and application range** | |
+| Width $b_a$ [mm] of the flange of a member which is symmetric about the minor axis | $60\ \text{mm} \le b_a \le 180\ \text{mm}$ |
+| Width $b_a$ [mm] of the flange of a $\Sigma$-, Z-, U- or C-cross-section | $60\ \text{mm} \le b_a \le 80\ \text{mm}$ |
+| Elastic modulus of the core $E_C$;<br>$E_C$ may be taken as the mean value of the compressive modulus $E_{Cc}$ and the tensile modulus $E_{Ct}$<br>$E_C = 0{,}5\,(E_{Cc} + E_{Ct})$ [N/mm²] | $2{,}0\ \text{N/mm}^2 \le E_C \le 8{,}0\ \text{N/mm}^2$ |
+| Sheet thickness $t_{cor}$ of both faces of the panel | $0{,}38 \le t_{cor} \le 0{,}71\ \text{mm}$ |
+| Characteristic value of the compressive strength $f_{Cc}$ of the core material | core materials PUR/PIR and XPS/EPS:<br>$f_{Cc} \ge 0{,}08\ \text{N/mm}^2$<br>core material mineral wool:<br>$f_{Cc} \ge 0{,}05\ \text{N/mm}^2$ |
+| Characteristic value of the tensile strength $f_{Ct}$ of the core material | $f_{Ct} \ge 0{,}06\ \text{N/mm}^2$ |
+| Diameter of the washer $d_W$ | $d_W \ge 16\ \text{mm}$ |
+
+If higher values of the parameters $b_a$, $E_C$ and $t_{cor}$ are encountered, the calculation procedure may be applied, but these values should be reduced to the corresponding upper limits of the application range. If lower values are encountered, tests according to EN 14509 shall be performed.
+
+$^{a}$ Values given for a duration of loading of $t = 100\,000$ hours may also be applied for longer durations.
 
 ### 11.5 Stressed skin design
 

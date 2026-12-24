@@ -127,7 +127,13 @@ For asymmetric sections and for members with bending moments that change sign al
 
 **Table 7.3 — Notional widths $b_p$ of plane elements, accounting for corner radii** *(PDF 53, печатная с. 49)*
 
-![[images/en1993_3_tab73.png]]
+| Case | Scheme |
+|---|---|
+| (a) midpoint of corner or bend | ![[images/en1993_3_sch73_a.png]] |
+| (b) notional flat width $b_p$ of plane flange elements | ![[images/en1993_3_sch73_b.png]]<br>with $c_1$, $c_2$: overall dimensions |
+| (c) notional flat width $b_p$ of a web | ![[images/en1993_3_sch73_c.png]]<br>$(b_p =$ slant height $s_w$) |
+| (d) notional flat width $b_p$ of plane elements adjacent to a fold | ![[images/en1993_3_sch73_d.png]] |
+| (e) notional flat width $b_p$ of plane elements adjacent to a groove stiffener | ![[images/en1993_3_sch73_e.png]] |
 
 where
 — X is the point of intersection of the midlines
@@ -191,7 +197,13 @@ $r_{ce,j}$ is the internal radius of curved element $j$.
 
 **Table 7.4 — Modelling of elements of a cross-section** *(PDF 55, печатная с. 51)*
 
-![[images/en1993_3_tab74.png]]
+| Type of element | Model | Type of element | Model |
+|---|---|---|---|
+| ![[images/en1993_3_sch74_r1c1.png]] | ![[images/en1993_3_sch74_r1c2.png]] | ![[images/en1993_3_sch74_r1c3.png]] | ![[images/en1993_3_sch74_r1c4.png]] |
+| ![[images/en1993_3_sch74_r2c1.png]] | ![[images/en1993_3_sch74_r2c2.png]] | ![[images/en1993_3_sch74_r2c3.png]] | ![[images/en1993_3_sch74_r2c4.png]] |
+| ![[images/en1993_3_sch74_r3c1.png]] | ![[images/en1993_3_sch74_r3c2.png]] | ![[images/en1993_3_sch74_r3c3.png]] | ![[images/en1993_3_sch74_r3c4.png]] |
+| ![[images/en1993_3_sch74_r4c1.png]] | ![[images/en1993_3_sch74_r4c2.png]] | ![[images/en1993_3_sch74_r4c3.png]] | ![[images/en1993_3_sch74_r4c4.png]] |
+| ![[images/en1993_3_sch74_r5c1.png]] | ![[images/en1993_3_sch74_r5c2.png]] | ![[images/en1993_3_sch74_r5c3.png]] | ![[images/en1993_3_sch74_r5c4.png]] |
 
 (3) Unless otherwise justified, the edges designed for lateral overlapping of sheeting should not be considered in the determination of the resistance and the stiffness of the sheeting. These edges are shown as dotted lines in Figure 7.2.
 
@@ -225,7 +237,13 @@ NOTE $c_1$, $c_2$: overall dimensions
 
 **Table 7.5 — Maximum width-to-thickness ratios** *(PDF 57, печатная с. 53)*
 
-![[images/en1993_3_tab75.png]]
+| Element of cross-section | Maximum value |
+|---|---|
+| ![[images/en1993_3_sch75_r1.png]] | $b/t \le 50$ |
+| ![[images/en1993_3_sch75_r2.png]] | $b/t \le 60$<br>$c/t \le 50$ |
+| ![[images/en1993_3_sch75_r3.png]] | $b/t \le 90$<br>$c_1/t \le 60$<br>$c_2/t \le 50$<br>with $c_1, c_2$:<br>overall dimensions |
+| ![[images/en1993_3_sch75_r4.png]] | $b/t \le 500$ |
+| ![[images/en1993_3_sch75_r5.png]] | $45^{\circ} \le \phi \le 90^{\circ}$<br>$h/t \le 500\sin\phi$ |
 
 (2) In order to provide sufficient stiffness while avoiding primary buckling of the stiffener itself, the sizes of edge stiffeners should be within the ranges indicated by Formulae (7.9) to (7.11):
 
@@ -457,7 +475,19 @@ $A_{st1}$, $A_{st2}$ are the effective areas of the edge stiffeners (including t
 
 **Table 7.6 — Determination of spring stiffness** *(PDF 65, печатная с. 61)*
 
-![[images/en1993_3_tab76.png]]
+**(a) Actual system**
+
+![[images/en1993_3_sch76_a.png]]
+
+**(b) Equivalent system**
+
+![[images/en1993_3_sch76_b.png]]
+
+**(c) Examplarily calculation of $v_{st}$ for C- and Z-sections**
+
+| Axial compression or minor axis bending | Major axis bending | Axial compression | Major or minor axis bending |
+|---|---|---|---|
+| ![[images/en1993_3_sch76_c1.png]] | ![[images/en1993_3_sch76_c2.png]] | ![[images/en1993_3_sch76_c3.png]] | ![[images/en1993_3_sch76_c4.png]] |
 
 (6) As a conservative alternative, the values of the rotational spring stiffnesses of an intermediate stiffener, $C_{\theta,1}$ and $C_{\theta,2}$, may be taken as equal to zero, and the deflection $v_{st}$ may be obtained from Formula (7.18):
 
@@ -599,7 +629,13 @@ $$ t_{red} = \chi_d \cdot t \tag{7.32} $$
 
 **Table 7.7 — Compressive resistance of a flange with an edge stiffener according to (3)** *(PDF 70, печатная с. 66)*
 
-![[images/en1993_3_tab77.png]]
+| Scheme | Procedure |
+|---|---|
+| ![[images/en1993_3_sch77_gross.png]] | Gross cross-section and boundary conditions according to (1) and (2) |
+| ![[images/en1993_3_sch77_step1.png]] | **Step 1: Local buckling of plane elements**<br>Calculate the effective cross-section ($b_{e1}$, $b_{e2}$, $c_{eff}$) according to (4) and (5) for $K_{st} = \infty$ |
+| ![[images/en1993_3_sch77_step2.png]] | **Step 2: Distortional buckling**<br>a) Calculate the elastic critical buckling stress $\sigma_{cr,st}$ according to (6),(7) or (8), using the area of the effective cross-section of the edge stiffener $A_{st}$ determined in step 1<br>b) Calculate the reduction factor $\chi_d$ for distortional buckling according to (9), based on $\sigma_{cr,st}$ |
+| ![[images/en1993_3_sch77_step3.png]] | **Step 3: Refine the effective cross-section of the edge stiffener (optional)**<br>Optionally, provided that $\chi_d < 1$, repeat step 1 by recalculating the effective width of the edge stiffener ($b_{e2}$, $c_{eff}$) with a reduced compressive stress $\sigma_{com,Ed,n,red}$ according to (10), using $\chi_d$ from the previous iteration and continuing until $\chi_{d,n} \approx \chi_{d,(n-1)}$, but $\chi_{d,n} \le \chi_{d,(n-1)}$. |
+| ![[images/en1993_3_sch77_step4.png]] | **Step 4: Adopt an effective cross-section of the edge stiffener**<br>Calculate a reduced thickness $t_{red}$ of the edge stiffener ($b_{e2}$, $c_{eff}$) based on $\chi_{d,n}$ according to (11) |
 
 $^a$ If the local-distortional buckling design according to 7.6.2 and 7.6.3.2 is based on the compressive stress $\sigma_{com,Ed}$, $f_{yb}$ should be replaced by $\sigma_{com,Ed}$.
 
@@ -667,7 +703,13 @@ $$ t_{red} = \chi_d \cdot t \tag{7.36} $$
 
 **Table 7.8 — Compressive resistance of a plane element with an intermediate stiffener according to (3)** *(PDF 73, печатная с. 69)*
 
-![[images/en1993_3_tab78.png]]
+| Scheme | Procedure |
+|---|---|
+| ![[images/en1993_3_sch78_gross.png]] | Gross cross-section and boundary conditions according to (1) and (2) |
+| ![[images/en1993_3_sch78_step1.png]] | **Step 1: Local buckling of plane elements**<br>Calculate the effective cross-section ($b_{1e1}$, $b_{1e2}$, $b_{2e1}$, $b_{2e2}$) according to (4) for $K_{st} = \infty$ |
+| ![[images/en1993_3_sch78_step2.png]] | **Step 2: Distortional buckling**<br>a) Calculate the elastic critical buckling stress $\sigma_{cr,st}$ according to (5), (6) or (7), using the area $A_{st}$ of the effective cross-section of the intermediate stiffener determined in step 1<br>b) Calculate the reduction factor $\chi_d$ for distortional buckling according to (8), based on $\sigma_{cr,st}$ |
+| ![[images/en1993_3_sch78_step3.png]] | **Step 3: Refine the effective cross-section of the intermediate stiffener (optional)**<br>Optionally, provided that $\chi_d < 1$, repeat step 1 by recalculating the effective width of the intermediate stiffener ($b_{1,e2}$, $b_{2,e1}$) with a reduced compressive stress $\sigma_{com,Ed,n,red}$ according to (9), using $\chi_d$ from the previous iteration and continuing until $\chi_{d,n} \approx \chi_{d,(n-1)}$, but $\chi_{d,n} \le \chi_{d,(n-1)}$. |
+| ![[images/en1993_3_sch78_step4.png]] | **Step 4: Adopt an effective cross-section of the intermediate stiffener**<br>Calculate a reduced thickness $t_{red}$ of the intermediate stiffener ($b_{1e2}$, $b_{2e1}$) based on $\chi_{d,n}$ according to (10) |
 
 $^a$ If the local-distortional buckling design according to 7.6.2 and 7.6.3.2 is based on the compressive stress $\sigma_{com,Ed}$, $f_{yb}$ should be replaced by $\sigma_{com,Ed}$.
 
@@ -727,9 +769,20 @@ $A_{st}$, $I_{st}$ are the cross-sectional area and the moment of inertia of the
 
 **Table 7.9 — Compression flange with one, two or multiple stiffeners** *(PDF 75–76, печатные с. 71–72)*
 
-![[images/en1993_3_tab79a.png]]
-
-![[images/en1993_3_tab79b.png]]
+| Case | Scheme |
+|---|---|
+| **Compression flange with one or two stiffeners — one stiffener** | |
+| (a) geometry | ![[images/en1993_3_sch79_one_a.png]] |
+| (b) stiffener width $b_{st}$ | ![[images/en1993_3_sch79_one_b.png]] |
+| (c) cross-section for calculating the effective area $A_{st}$ | ![[images/en1993_3_sch79_one_c.png]] |
+| (d) cross-section for calculating the effective moment of inertia $I_{st}$ | ![[images/en1993_3_sch79_one_d.png]] |
+| **Compression flange with one or two stiffeners — two stiffeners** | |
+| (a) geometry | ![[images/en1993_3_sch79_two_a.png]] |
+| (b) stiffener width $b_{st}$ | ![[images/en1993_3_sch79_two_b.png]] |
+| (c) cross-section for calculating the effective area $A_{st}$ | ![[images/en1993_3_sch79_two_c.png]] |
+| (d) cross-section for calculating the effective moment of inertia $I_{st}$ | ![[images/en1993_3_sch79_two_d.png]] |
+| **Compression flange with multiple stiffeners** | |
+| (a) geometry and centroidal axis $a$-$a$; (b) developed flange width $b_{st,d,mult}$ | ![[images/en1993_3_sch79_multi.png]] |
 
 (4) For a flange with three or more similar stiffeners the effective area of the entire flange should be obtained from Formula (7.41):
 
@@ -931,7 +984,11 @@ $A_{st,a}$ as defined in (3).
 
 **Table 7.10 — Web stiffeners in trapezoidal sheeting** *(PDF 82, печатная с. 78)*
 
-![[images/en1993_3_tab710.png]]
+| Case | Scheme |
+|---|---|
+| (a) geometry | ![[images/en1993_3_sch710_a.png]] |
+| (b) cross-section for calculating the effective area $A_{st,a}$ | ![[images/en1993_3_sch710_b.png]] |
+| (c) cross-section for calculating the effective moment of inertia $I_{st,a}$ | ![[images/en1993_3_sch710_c.png]] |
 
 (9) If the flanges are unstiffened, the reduction factor $\chi_d$ should be obtained directly from $\sigma_{cr,st,a}$ using the method given in 7.6.3.2.
 
