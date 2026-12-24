@@ -288,6 +288,11 @@ $M_{j,b2,Ed}$ is the moment at the intersection from the left hand beam.
 
 **Table 5.4: Approximate values for the transformation parameter $\beta$**
 
-![[images/en1993_1_8_tab54.png]]
+| Type of joint configuration | Action | Value of $\beta$ |
+|---|---|---|
+| ![[images/en1993_1_8_sch54_type1.png]] | $M_{b1,Ed}$ | $\beta \approx 1$ |
+| ![[images/en1993_1_8_sch54_type2.png]] | $M_{b1,Ed} = M_{b2,Ed}$<br>$M_{b1,Ed} / M_{b2,Ed} > 0$<br>$M_{b1,Ed} / M_{b2,Ed} < 0$<br>$M_{b1,Ed} + M_{b2,Ed} = 0$ | $\beta = 0$ $^{*)}$<br>$\beta \approx 1$<br>$\beta \approx 2$<br>$\beta \approx 2$ |
+
+$^{*)}$ In this case the value of $\beta$ is the exact value rather than an approximation.
 
 > Текст перенесен и сверен по растрам страниц PDF 52–61 (печатные с. 50–59); рисунки 5.1–5.8 и графическая таблица 5.4 вырезаны из растра PDF 53–61 при 300 dpi (2026-12-24). [[_Состояние сверки EN 1993-1-8-2005|Состояние сверки]].

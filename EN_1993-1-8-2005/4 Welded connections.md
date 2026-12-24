@@ -385,6 +385,19 @@ $L_w$ is the length of the weld (in metres).
 
 **Table 4.2: Conditions for welding cold-formed zones and adjacent material**
 
-![[images/en1993_1_8_tab42.png]]
+| $r/t$ | Strain due to cold forming (%) | Maximum thickness (mm): Generally — Predominantly static loading | Maximum thickness (mm): Generally — Where fatigue predominates | Maximum thickness (mm): Fully killed Aluminium-killed steel (Al $\ge$ 0,02 %) |
+|---|---|---|---|---|
+| $\ge 25$ | $\le 2$ | any | any | any |
+| $\ge 10$ | $\le 5$ | any | 16 | any |
+| $\ge 3,0$ | $\le 14$ | 24 | 12 | 24 |
+| $\ge 2,0$ | $\le 20$ | 12 | 10 | 12 |
+| $\ge 1,5$ | $\le 25$ | 8 | 8 | 10 |
+| $\ge 1,0$ | $\le 33$ | 4 | 4 | 6 |
+
+![[images/en1993_1_8_sch42.png]]
+
+[AC2] NOTE Cold formed hollow sections according to EN 10.219 which do not satisfy the limits given in Table 4.2 can be assumed to satisfy these limits if these sections have a thickness not exceeding 12,5 mm and are Al-killed with a quality J2H, K2H, MH, MLH, NH or NLH and further satisfy C $\le$ 0,18%, P $\le$ 0,020% and S $\le$ 0,012%.
+
+In other cases welding is only permitted within a distance of 5t from the corners if it can be shown by tests that welding is permitted for that particular application. [AC2]
 
 > Текст перенесен и сверен по растрам страниц PDF 40–51 (печатные с. 38–49); рисунки 4.1–4.9 и графическая таблица 4.2 вырезаны из растра PDF 42–51 при 300 dpi (2026-12-24). [[_Состояние сверки EN 1993-1-8-2005|Состояние сверки]].

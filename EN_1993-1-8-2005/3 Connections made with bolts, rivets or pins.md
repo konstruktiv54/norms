@@ -451,7 +451,10 @@ NOTE: The rules given in 6.2.4 implicitly account for prying forces.
 
 **Table 3.9: Geometrical requirements for pin ended members**
 
-![[images/en1993_1_8_tab39.png]]
+| Type | Scheme | Conditions |
+|---|---|---|
+| Type A: Given thickness $t$ | ![[images/en1993_1_8_sch39_a.png]] | $a \ge \dfrac{F_{Ed}\gamma_{M0}}{2 t f_y} + \dfrac{2 d_0}{3}$ &nbsp;:&nbsp; $c \ge \dfrac{F_{Ed}\gamma_{M0}}{2 t f_y} + \dfrac{d_0}{3}$ |
+| Type B: Given geometry | ![[images/en1993_1_8_sch39_b.png]] | $t \ge 0{,}7\sqrt{\dfrac{F_{Ed}\gamma_{M0}}{f_y}}$ &nbsp;:&nbsp; $d_0 \le 2{,}5\,t$ |
 
 (4) Pin connected members should be arranged such to avoid eccentricity and should be of sufficient size to distribute the load from the area of the member with the pin hole into the member away from the pin.
 

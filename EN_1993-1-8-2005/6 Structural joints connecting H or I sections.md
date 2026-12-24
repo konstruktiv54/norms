@@ -60,17 +60,30 @@ NOTE: In certain cases the actual moment-rotation behaviour of a joint includes 
 
 **Table 6.1: Basic joint components**
 
-![[images/en1993_1_8_tab61a.png]]
+| No | Component | Scheme | Design Resistance | Stiffness coefficient | Rotation capacity |
+|---|---|---|---|---|---|
+| 1 | Column web panel in shear | ![[images/en1993_1_8_sch61_1.png]] | 6.2.6.1 | 6.3.2 | 6.4.2 and 6.4.3 |
+| 2 | Column web In transverse compression | ![[images/en1993_1_8_sch61_2.png]] | 6.2.6.2 | 6.3.2 | 6.4.2 and 6.4.3 |
+| 3 | Column web in transverse tension | ![[images/en1993_1_8_sch61_3.png]] | 6.2.6.3 | 6.3.2 | 6.4.2 and 6.4.3 |
+| 4 | Column flange in bending | ![[images/en1993_1_8_sch61_4.png]] | 6.2.6.4 | 6.3.2 | 6.4.2 and 6.4.3 |
+| 5 | End-plate in bending | ![[images/en1993_1_8_sch61_5.png]] | 6.2.6.5 | 6.3.2 | 6.4.2 |
+| 6 | Flange cleat in bending | ![[images/en1993_1_8_sch61_6.png]] | 6.2.6.6 | 6.3.2 | 6.4.2 |
+| 7 | Beam or column flange and web in compression | ![[images/en1993_1_8_sch61_7.png]] | 6.2.6.7 | 6.3.2 | $^{*)}$ |
+| 8 | Beam web in tension | ![[images/en1993_1_8_sch61_8.png]] | 6.2.6.8 | 6.3.2 | $^{*)}$ |
+| 9 | Plate in tension or compression | ![[images/en1993_1_8_sch61_9.png]] | in tension:<br>- EN 1993-1-1<br>in compression:<br>- EN 1993-1-1 | 6.3.2 | $^{*)}$ |
+| 10 | Bolts in tension | ![[images/en1993_1_8_sch61_10.png]] | With column flange:<br>- 6.2.6.4<br>with end-plate:<br>- 6.2.6.5<br>with flange cleat:<br>- 6.2.6.6 | 6.3.2 | [AC2] 6.4.2 [AC2] |
+| 11 | Bolts in shear | ![[images/en1993_1_8_sch61_11.png]] | 3.6 | 6.3.2 | 6.4.2 |
+| 12 | Bolts in bearing (on beam flange, column flange, end-plate or cleat) | ![[images/en1993_1_8_sch61_12.png]] | 3.6 | 6.3.2 | $^{*)}$ |
+| 13 | Concrete in compression including grout |  | 6.2.6.9 | 6.3.2 | $^{*)}$ |
+| 14 | Base plate in bending under compression |  | 6.2.6.10 | 6.3.2 | $^{*)}$ |
+| 15 | Base plate in bending under tension |  | 6.2.6.11 | 6.3.2 | $^{*)}$ |
+| 16 | Anchor bolts in tension |  | 6.2.6.12 | 6.3.2 | $^{*)}$ |
+| 17 | Anchor bolts in shear |  | 6.2.2 | $^{*)}$ | $^{*)}$ |
+| 18 | Anchor bolts in bearing |  | 6.2.2 | $^{*)}$ | $^{*)}$ |
+| 19 | Welds |  | 4 | 6.3.2 | $^{*)}$ |
+| 20 | Haunched beam | ![[images/en1993_1_8_sch61_20.png]] | 6.2.6.7 | 6.3.2 | $^{*)}$ |
 
-*Table 6.1: Basic joint components (page 1 of 3: components 1–6)*
-
-![[images/en1993_1_8_tab61b.png]]
-
-*Table 6.1: Basic joint components (page 2 of 3: components 7–12)*
-
-![[images/en1993_1_8_tab61c.png]]
-
-*Table 6.1: Basic joint components (page 3 of 3: components 13–20)*
+$^{*)}$ No information available in this part.
 
 ## 6.2 Design Resistance
 
@@ -198,7 +211,61 @@ NOTE: Prying effects are implicitly taken into account when determining the desi
 
 **Table 6.2: Design Resistance $F_{T,Rd}$ of a T-stub flange**
 
-![[images/en1993_1_8_tab62.png]]
+| Mode | Method 1 (prying forces may develop, i.e. $L_b \le L_b^{*}$) | Method 2 (alternative method) (prying forces may develop, i.e. $L_b \le L_b^{*}$) | No prying forces |
+|---|---|---|---|
+| Mode 1 — without backing plates | $F_{T,1,Rd} = \dfrac{4M_{pl,1,Rd}}{m}$ | $F_{T,1,Rd} = \dfrac{(8n - 2e_w)M_{pl,1,Rd}}{2mn - e_w(m+n)}$ | $F_{T,1-2,Rd} = \dfrac{2M_{pl,1,Rd}}{m}$ |
+| Mode 1 — with backing plates | $F_{T,1,Rd} = \dfrac{4M_{pl,1,Rd} + 2M_{bp,Rd}}{m}$ | $F_{T,1,Rd} = \dfrac{(8n - 2e_w)M_{pl,1,Rd} + 4nM_{bp,Rd}}{2mn - e_w(m+n)}$ | $F_{T,1-2,Rd} = \dfrac{2M_{pl,1,Rd}}{m}$ |
+| Mode 2 | $F_{T,2,Rd} = \dfrac{2M_{pl,2,Rd} + n\sum F_{t,Rd}}{m+n}$ | | |
+| Mode 3 | $F_{T,3,Rd} = \sum F_{t,Rd}$ | | |
+
+Mode 1: Complete yielding of the flange
+
+Mode 2: Bolt failure with yielding of the flange
+
+Mode 3: Bolt failure
+
+$L_b$ &nbsp; is - the bolt elongation length, taken equal to the grip length (total thickness of material and washers), plus half the sum of the height of the bolt head and the height of the nut or
+- the anchor bolt elongation length, taken equal to the sum of 8 times the nominal bolt diameter, the grout layer, the plate thickness, the washer and half the height of the nut
+
+[AC2] $L_b^{*} = \dfrac{8,8\,m^3 A_s n_b}{\sum l_{eff,1} t_f^3}$ [AC2]
+
+$F_{T,Rd}$ &nbsp; is the design tension resistance of a T-stub flange
+
+$Q$ &nbsp; is the prying force
+
+$M_{pl,1,Rd} = 0,25\sum l_{eff,1} t_f^2 f_y / \gamma_{M0}$
+
+$M_{pl,2,Rd} = 0,25\sum l_{eff,2} t_f^2 f_y / \gamma_{M0}$
+
+$M_{bp,Rd} = 0,25\sum l_{eff,1} t_{bp}^2 f_{y,bp} / \gamma_{M0}$
+
+$n = e_{min}$ &nbsp; but &nbsp; $n \le 1,25m$
+
+[AC2] $n_b$ &nbsp; is the number of bolt rows (with 2 bolts per row) [AC2]
+
+$F_{t,Rd}$ &nbsp; is the design tension resistance of a bolt, see Table 3.4;
+
+$\sum F_{t,Rd}$ &nbsp; is the total value of $F_{t,Rd}$ for all the bolts in the T-stub;
+
+$\sum l_{eff,1}$ &nbsp; is the value of $\sum l_{eff}$ for mode 1;
+
+$\sum l_{eff,2}$ &nbsp; is the value of $\sum l_{eff}$ for mode 2;
+
+$e_{min}$, $m$ and $t_f$ are as indicated in Figure 6.2.
+
+$f_{y,bp}$ &nbsp; is the yield strength of the backing plates;
+
+$t_{bp}$ &nbsp; is the thickness of the backing plates;
+
+$e_w = d_w/4$;
+
+$d_w$ &nbsp; is the diameter of the washer, or the width across points of the bolt head or nut, as relevant.
+
+![[images/en1993_1_8_sch62.png]]
+
+**NOTE 1:** In bolted beam-to-column joints or beam splices it may be assumed that prying forces will develop.
+
+**NOTE 2:** In method 2, the force applied to the T-stub flange by a bolt is assumed to be uniformly distributed under the washer, the bolt head or the nut, as appropriate, see figure, instead of concentrated at the centre-line of the bolt. This assumption leads to a higher value for mode 1, but leaves the values for $F_{T,1-2,Rd}$ and modes 2 and 3 unchanged.
 
 #### 6.2.4.2 Individual bolt-rows, bolt-groups and groups of bolt-rows
 
@@ -390,7 +457,18 @@ $k_{wc}$ is a reduction factor and is given in 6.2.6.2(2).
 
 **Table 6.3: Reduction factor $\omega$ for interaction with shear**
 
-![[images/en1993_1_8_tab63.png]]
+| Transformation parameter $\beta$ | Reduction factor $\omega$ |
+|---|---|
+| $0 \le \beta \le 0,5$ | $\omega = 1$ |
+| $0,5 < \beta < 1$ | $\omega = \omega_1 + 2(1-\beta)(1-\omega_1)$ |
+| $\beta = 1$ | $\omega = \omega_1$ |
+| $1 < \beta < 2$ | $\omega = \omega_1 + (\beta - 1)(\omega_2 - \omega_1)$ |
+| $\beta = 2$ | $\omega = \omega_2$ |
+| $\omega_1 = \dfrac{1}{\sqrt{1 + 1,3\left(b_{eff,c,wc} t_{wc} / A_{vc}\right)^2}}$ | $\omega_2 = \dfrac{1}{\sqrt{1 + 5,2\left(b_{eff,c,wc} t_{wc} / A_{vc}\right)^2}}$ |
+
+$A_{vc}$ &nbsp; is the shear area of the column, see 6.2.6.1;
+
+$\beta$ &nbsp; is the transformation parameter, see 5.3(7).
 
 (2) Where the maximum longitudinal compressive stress $\sigma_{com,Ed}$ due to axial force and bending moment in the column exceeds $0,7f_{y,wc}$ in the web (adjacent to the root radius for a rolled section or the toe of the weld for a welded section), its effect on the design resistance of the column web in compression should be allowed for by multiplying the value of $F_{c,wc,Rd}$ given by expression (6.9) by a reduction factor $k_{wc}$ as follows:
 
@@ -482,7 +560,14 @@ NOTE: In welded joints, the transverse stiffeners are normally aligned with the 
 
 **Table 6.4: Effective lengths for an unstiffened column flange**
 
-![[images/en1993_1_8_tab64.png]]
+| Bolt-row Location | Bolt-row considered individually: Circular patterns $l_{eff,cp}$ | Bolt-row considered individually: Non-circular patterns $l_{eff,nc}$ | Bolt-row considered as part of a group of bolt-rows: Circular patterns $l_{eff,cp}$ | Bolt-row considered as part of a group of bolt-rows: Non-circular patterns $l_{eff,nc}$ |
+|---|---|---|---|---|
+| Inner bolt-row | $2\pi m$ | $4m + 1,25e$ | $2p$ | $p$ |
+| End bolt-row | The smaller of:<br>$2\pi m$<br>$\pi m + 2e_1$ | The smaller of:<br>$4m + 1,25e$<br>$2m + 0,625e + e_1$ | The smaller of:<br>$\pi m + p$<br>$2e_1 + p$ | The smaller of:<br>$2m + 0,625e + 0,5p$<br>$e_1 + 0,5p$ |
+| Mode 1: | $l_{eff,1} = l_{eff,nc}$ but $l_{eff,1} \le l_{eff,cp}$ | | $\sum l_{eff,1} = \sum l_{eff,nc}$ but $\sum l_{eff,1} \le \sum l_{eff,cp}$ | |
+| Mode 2: | $l_{eff,2} = l_{eff,nc}$ | | $\sum l_{eff,2} = \sum l_{eff,nc}$ | |
+
+[AC2] $e_1$ is the distance from the centre of the fasteners in the end row to the adjacent free end of the column flange measured in the direction of the axis of the column profile (see row 1 and row 2 in Figure 6.9). [AC2]
 
 ##### 6.2.6.4.2 Stiffened column flange, joint with bolted end-plate or flange cleats
 
@@ -507,7 +592,18 @@ NOTE: In welded joints, the transverse stiffeners are normally aligned with the 
 
 **Table 6.5: Effective lengths for a stiffened column flange**
 
-![[images/en1993_1_8_tab65.png]]
+| Bolt-row Location | Bolt-row considered individually: Circular patterns $l_{eff,cp}$ | Bolt-row considered individually: Non-circular patterns $l_{eff,nc}$ | Bolt-row considered as part of a group of bolt-rows: Circular patterns $l_{eff,cp}$ | Bolt-row considered as part of a group of bolt-rows: Non-circular patterns $l_{eff,nc}$ |
+|---|---|---|---|---|
+| Bolt-row adjacent to a stiffener | $2\pi m$ | $\alpha m$ | $\pi m + p$ | $0,5p + \alpha m - (2m + 0,625e)$ |
+| Other inner bolt-row | $2\pi m$ | $4m + 1,25e$ | $2p$ | $p$ |
+| Other end bolt-row | The smaller of:<br>$2\pi m$<br>$\pi m + 2e_1$ | The smaller of:<br>$4m + 1,25e$<br>$2m + 0,625e + e_1$ | The smaller of:<br>$\pi m + p$<br>$2e_1 + p$ | The smaller of:<br>$2m + 0,625e + 0,5p$<br>$e_1 + 0,5p$ |
+| End bolt-row adjacent to a stiffener | The smaller of:<br>$2\pi m$<br>$\pi m + 2e_1$ | $e_1 + \alpha m - (2m + 0,625e)$ | not relevant | not relevant |
+| For Mode 1: | $l_{eff,1} = l_{eff,nc}$ but $l_{eff,1} \le l_{eff,cp}$ | | $\sum l_{eff,1} = \sum l_{eff,nc}$ but $\sum l_{eff,1} \le \sum l_{eff,cp}$ | |
+| For Mode 2: | $l_{eff,2} = l_{eff,nc}$ | | $\sum l_{eff,2} = \sum l_{eff,nc}$ | |
+
+$\alpha$ should be obtained from Figure 6.11.
+
+[AC2] $e_1$ is the distance from the centre of the fasteners in the end row to the adjacent stiffener of the column flange measured in the direction of the axis of the column profile (see row 1 and row 4 in Figure 6.9). [AC2]
 
 ##### 6.2.6.4.3 Unstiffened column flange, welded connection
 
@@ -542,7 +638,16 @@ NOTE: See also the requirements specified in [AC2] 4.10 [AC2]
 
 **Table 6.6: Effective lengths for an end-plate**
 
-![[images/en1993_1_8_tab66.png]]
+| Bolt-row location | Bolt-row considered individually: Circular patterns $l_{eff,cp}$ | Bolt-row considered individually: Non-circular patterns $l_{eff,nc}$ | Bolt-row considered as part of a group of bolt-rows: Circular patterns $l_{eff,cp}$ | Bolt-row considered as part of a group of bolt-rows: Non-circular patterns $l_{eff,nc}$ |
+|---|---|---|---|---|
+| Bolt-row outside tension flange of beam | Smallest of:<br>$2\pi m_x$<br>$\pi m_x + w$<br>$\pi m_x + 2e$ | Smallest of:<br>$4m_x + 1,25e_x$<br>$e + 2m_x + 0,625e_x$<br>$0,5b_p$<br>$0,5w + 2m_x + 0,625e_x$ | — | — |
+| First bolt-row below tension flange of beam | $2\pi m$ | $\alpha m$ | $\pi m + p$ | $0,5p + \alpha m - (2m + 0,625e)$ |
+| Other inner bolt-row | $2\pi m$ | $4m + 1,25e$ | $2p$ | $p$ |
+| Other end bolt-row | $2\pi m$ | $4m + 1,25e$ | $\pi m + p$ | $2m + 0,625e + 0,5p$ |
+| Mode 1: | $l_{eff,1} = l_{eff,nc}$ but $l_{eff,1} \le l_{eff,cp}$ | | $\sum l_{eff,1} = \sum l_{eff,nc}$ but $\sum l_{eff,1} \le \sum l_{eff,cp}$ | |
+| Mode 2: | $l_{eff,2} = l_{eff,nc}$ | | $\sum l_{eff,2} = \sum l_{eff,nc}$ | |
+
+$\alpha$ should be obtained from Figure 6.11.
 
 #### 6.2.6.6 Flange cleat in bending
 
@@ -837,7 +942,16 @@ Where the above methods are inadequate special elements such as blocks or bar sh
 
 **Table 6.7: Design moment resistance $M_{j,Rd}$ of column bases**
 
-![[images/en1993_1_8_tab67.png]]
+| Loading | Lever arm $z$ | Design moment resistance $M_{j,Rd}$ |
+|---|---|---|
+| Left side in tension<br>Right side in compression | $z = z_{T,l} + z_{C,r}$ | $N_{Ed} > 0$ and $e > z_{T,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $e \le -z_{C,r}$<br>The smaller of $\dfrac{F_{T,l,Rd}\,z}{z_{C,r}/e + 1}$ and $\dfrac{-F_{C,r,Rd}\,z}{z_{T,l}/e - 1}$ |
+| Left side in tension<br>Right side in tension | $z = z_{T,l} + z_{T,r}$ | $N_{Ed} > 0$ and $0 < e < z_{T,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} > 0$ and $-z_{T,r} < e \le 0$<br>The smaller of $\dfrac{F_{T,l,Rd}\,z}{z_{T,r}/e + 1}$ and $\dfrac{F_{T,r,Rd}\,z}{z_{T,l}/e - 1}$<br>The smaller of $\dfrac{F_{T,l,Rd}\,z}{z_{T,r}/e + 1}$ and $\dfrac{F_{T,l,Rd}\,z}{z_{T,l}/e - 1}$ |
+| Left side in compression<br>Right side in tension | $z = z_{C,l} + z_{T,r}$ | $N_{Ed} > 0$ and $e \le -z_{T,r}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $e > z_{C,l}$<br>The smaller of $\dfrac{-F_{C,l,Rd}\,z}{z_{T,r}/e + 1}$ and $\dfrac{F_{T,r,Rd}\,z}{z_{C,l}/e - 1}$ |
+| Left side in compression<br>Right side in compression | $z = z_{C,l} + z_{C,r}$ | $N_{Ed} \le 0$ and $0 < e < z_{C,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $-z_{C,r} < e \le 0$<br>The smaller of $\dfrac{-F_{C,l,Rd}\,z}{z_{C,r}/e + 1}$ and $\dfrac{-F_{C,r,Rd}\,z}{z_{C,l}/e - 1}$<br>The smaller of $\dfrac{-F_{C,l,Rd}\,z}{z_{C,r}/e + 1}$ and $\dfrac{-F_{C,r,Rd}\,z}{z_{C,l}/e - 1}$ |
+
+$M_{Ed} > 0$ is clockwise, $N_{Ed} > 0$ is tension
+
+$e = \dfrac{M_{Ed}}{N_{Ed}} = \dfrac{M_{Rd}}{N_{Rd}}$
 
 ## 6.3 Rotational stiffness
 
@@ -889,11 +1003,33 @@ in which the coefficient $\psi$ is obtained from Table 6.8.
 
 **Table 6.9: Joints with welded connections or bolted angle flange cleat connections**
 
-![[images/en1993_1_8_tab69.png]]
+| Beam-to-column joint with welded connections | Stiffness coefficients $k_i$ to be taken into account |
+|---|---|
+| Single-sided | $k_1; k_2; k_3$ |
+| Double-sided – Moments equal and opposite | $k_2; k_3$ |
+| Double-sided – Moments unequal | $k_1; k_2; k_3$ |
+| **Beam-to-column joint with Bolted angle flange cleat connections** | **Stiffness coefficients $k_i$ to be taken into account** |
+| Single-sided | $k_1; k_2; k_3; k_4; k_6; k_{10}; k_{11}^{*)}, k_{12}^{**)}$ |
+| Double-sided – Moments equal and opposite | $k_2; k_3; k_4; k_6; k_{10}; k_{11}^{*)}, k_{12}^{**)}$ |
+| Double-sided – Moments unequal | $k_1; k_2; k_3; k_4; k_6; k_{10}; k_{11}^{*)}, k_{12}^{**)}$ |
+| ![[images/en1993_1_8_sch69.png]]<br>Moments equal and opposite &nbsp;&nbsp;&nbsp;&nbsp; Moments unequal | $^{*)}$ Two $k_{11}$ coefficients, one for each flange;<br>$^{**)}$ Four $k_{12}$ coefficients, one for each flange and one for each cleat. |
 
 **Table 6.10: Joints with bolted end-plate connections and base plate connections**
 
-![[images/en1993_1_8_tab610.png]]
+| Beam-to-column joint with bolted end-plate connections | Number of bolt-rows in tension | Stiffness coefficients $k_i$ to be taken into account |
+|---|---|---|
+| Single-sided | One | $k_1; k_2; k_3; k_4; k_5; k_{10}$ |
+| Single-sided | Two or more | $k_1; k_2; k_{eq}$ |
+| Double sided – Moments equal and opposite | One | $k_2; k_3; k_4; k_5; k_{10}$ |
+| Double sided – Moments equal and opposite | Two or more | $k_2; k_{eq}$ |
+| Double sided – Moments unequal | One | $k_1; k_2; k_3; k_4; k_5; k_{10}$ |
+| Double sided – Moments unequal | Two or more | $k_1; k_2; k_{eq}$ |
+| **Beam splice with bolted end-plates** | **Number of bolt-rows in tension** | **Stiffness coefficients $k_i$ to be taken into account** |
+| Double sided - Moments equal and opposite | One | $k_5[\text{left}]; k_5[\text{right}]; k_{10}$ |
+| Double sided - Moments equal and opposite | Two or more | $k_{eq}$ |
+| **Base plate connections** | **Number of bolt-rows in tension** | **Stiffness coefficients $k_i$ to be taken into account** |
+| Base plate connections | One | $k_{13}; k_{15}; k_{16}$ |
+| Base plate connections | Two or more | $k_{13}; k_{15}$ and $k_{16}$ for each bolt row |
 
 ### 6.3.2 Stiffness coefficients for basic joint components
 
@@ -901,15 +1037,39 @@ in which the coefficient $\psi$ is obtained from Table 6.8.
 
 **Table 6.11: Stiffness coefficients for basic joint components**
 
-![[images/en1993_1_8_tab611a.png]]
+| Component | Stiffness coefficient $k_i$ |
+|---|---|
+| *Column web panel in shear* | Unstiffened, single-sided joint, or a double-sided joint in which the beam depths are similar:<br>$k_1 = \dfrac{0,38 A_{vc}}{\beta z}$<br>stiffened: $k_1 = \infty$<br>$z$ is the lever arm from Figure 6.15;<br>$\beta$ is the transformation parameter from 5.3(7). |
+| *Column web in compression* | unstiffened: $k_2 = \dfrac{0,7 b_{eff,c,wc} t_{wc}}{d_c}$<br>stiffened: $k_2 = \infty$<br>$b_{eff,c,wc}$ is the effective width from 6.2.6.2 |
+| *Column web in tension* | stiffened or unstiffened bolted connection with a single bolt-row in tension or unstiffened welded connection:<br>$k_3 = \dfrac{0,7 b_{eff,t,wc} t_{wc}}{d_c}$<br>stiffened welded connection: $k_3 = \infty$<br>$b_{eff,t,wc}$ is the effective width of the column web in tension from 6.2.6.3. For a joint with a single bolt-row in tension, $b_{eff,t,wc}$ should be taken as equal to the smallest of the effective lengths $l_{eff}$ (individually or as part of a group of bolt-rows) given for this bolt-row in Table 6.4 (for an unstiffened column flange) or Table 6.5 (for a stiffened column flange). |
+| *Column flange in bending* (for a single bolt-row in tension) | $k_4 = \dfrac{0,9 l_{eff} t_{fc}^3}{m^3}$<br>$l_{eff}$ is the smallest of the effective lengths (individually or as part of a bolt group) for this bolt-row given in Table 6.4 for an unstiffened column flange or Table 6.5 for a stiffened column flange;<br>$m$ is as defined in Figure 6.8. |
+| *End-plate in bending* (for a single bolt-row in tension) | $k_5 = \dfrac{0,9 l_{eff} t_p^3}{m^3}$<br>$l_{eff}$ is the smallest of the effective lengths (individually or as part of a group of bolt-rows) given for this bolt-row in Table 6.6;<br>$m$ is generally as defined in Figure 6.11, but for a bolt-row located in the extended part of an extended end-plate $m = m_x$, where $m_x$ is as defined in Figure 6.10. |
+| *Flange cleat in bending* | $k_6 = \dfrac{0,9 l_{eff} t_a^3}{m^3}$<br>$l_{eff}$ is the effective length of the flange cleat from Figure 6.12;<br>$m$ is as defined in Figure 6.13. |
+| *Bolts in tension* (for a single bolt-row) | $k_{10} = 1,6 A_s / L_b$ &nbsp; preloaded or non-preloaded<br>$L_b$ is the bolt elongation length, taken as equal to the grip length (total thickness of material and washers), plus half the sum of the height of the bolt head and the height of the nut. |
+| *Bolts in shear* | non-preloaded: $k_{11}$ (or $k_{17}$) $= \dfrac{16 n_b d^2 f_{ub}}{E d_{M16}}$<br>preloaded $^{*)}$: $k_{11} = \infty$<br>$d_{M16}$ is the nominal diameter of an M16 bolt;<br>$n_b$ is the number of bolt-rows in shear. |
+| *Bolts in bearing* (for each component $j$ on which the bolts bear) | non-preloaded: $k_{12}$ (or $k_{18}$) $= \dfrac{24 n_b k_b k_t d f_u}{E}$<br>preloaded $^{*)}$: $k_{12} = \infty$<br>$k_b = k_{b1}$ but $k_b \le k_{b2}$<br>$k_{b1} = 0,25 e_b/d + 0,5$ but $k_{b1} \le 1,25$<br>$k_{b2} = 0,25 p_b/d + 0,375$ but $k_{b2} \le 1,25$<br>$k_t = 1,5 t_j / d_{M16}$ but $k_t \le 2,5$<br>$e_b$ is the distance from the bolt-row to the free edge of the plate in the direction of load transfer;<br>$f_u$ is the ultimate tensile strength of the steel on which the bolt bears;<br>$p_b$ is the spacing of the bolt-rows in the direction of load transfer;<br>$t_j$ is the thickness of that component. |
+| *Concrete in compression* (including grout) | $k_{13} = \dfrac{E_c \sqrt{b_{eff} l_{eff}}}{1,275 E}$<br>$b_{eff}$ is the effective width of the T-stub flange, see 6.2.5(3);<br>$l_{eff}$ is the effective length of the T-stub flange, see 6.2.5(3). |
+| *Plate in bending under compression* | $k_{14} = \infty$<br>This coefficient is already taken into consideration in the calculation of the stiffness coefficient $k_{13}$ |
+| *Base plate in bending under tension* (for a single bolt row in tension) | with prying forces $^{**)}$: $k_{15} = \dfrac{0,85 l_{eff} t_p^3}{m^3}$<br>without prying forces $^{**)}$: $k_{15} = \dfrac{0,425 l_{eff} t_p^3}{m^3}$<br>$l_{eff}$ is the effective length of the T-stub flange, see 6.2.5(3);<br>$t_p$ is the thickness of the base plate;<br>$m$ is the distance according to Figure 6.8. |
+| *Anchor bolts in tension* | with prying forces $^{**)}$: $k_{16} = 1,6 A_s / L_b$<br>without prying forces $^{**)}$: $k_{16} = 2,0 A_s / L_b$<br>$L_b$ is the anchor bolt elongation length, taken as equal to the sum of 8 times the nominal bolt diameter, the grout layer, the plate thickness, the washer and half of the height of the nut. |
 
-*Table 6.11: Stiffness coefficients for basic joint components (continued)*
+$^{*)}$ provided that the bolts have been designed not to slip into bearing at the load level concerned
 
-![[images/en1993_1_8_tab611b.png]]
+$^{**)}$ prying forces may develop, if $L_b \le \dfrac{8,8 m^3 A_s}{l_{eff} t^3}$
 
-*Table 6.11: Notes 1–5 to Table 6.11*
+**NOTE 1:** When calculating $b_{eff}$ and $l_{eff}$ the distance $c$ should be taken as 1,25 times the base plate thickness.
 
-![[images/en1993_1_8_tab611notes.png]]
+**NOTE 2:** Backing plates should be assumed not to affect the rotational stiffness $S_j$ of the joint.
+
+**NOTE 3:** For welds ($k_{19}$) the stiffness coefficient should be taken as equal to infinity. This component need not be taken into account when calculating the rotational stiffness $S_j$.
+
+**NOTE 4:** For beam flange and web in compression ($k_7$), beam web in tension ($k_8$), plate in tension or compression ($k_9$), haunched beams ($k_{20}$), the stiffness coefficients should be taken as equal to infinity. These components need not be taken into account when calculating the rotational stiffness $S_j$.
+
+**NOTE 5:** Where a supplementary web plate is used, the stiffness coefficients for the relevant basic joint components $k_1$ to $k_3$ should be increased as follows:
+
+- $k_1$ for the column web panel in shear should be based on the increased shear area $A_{vc}$ from 6.2.6.1(6);
+- $k_2$ for the column web in compression should be based on the effective thickness of the web from 6.2.6.2(6);
+- $k_3$ for the column web in tension, should be based on the effective thickness of the web from 6.2.6.3(8).
 
 ### 6.3.3 End-plate joints with two or more bolt-rows in tension
 
@@ -979,7 +1139,16 @@ $k_{C,r}$ is the compression stiffness coefficient of the right hand side of the
 
 **Table 6.12: Rotational stiffness $S_j$ of column bases**
 
-![[images/en1993_1_8_tab612.png]]
+| Loading | Lever arm $z$ | Rotational stiffness $S_{j,ini}$ |
+|---|---|---|
+| Left side in tension<br>Right side in compression | $z = z_{T,l} + z_{C,r}$ | $N_{Ed} > 0$ and $e > z_{T,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $e \le -z_{C,r}$<br>$\dfrac{E z^2}{\mu(1/k_{T,l} + 1/k_{C,r})}\,\dfrac{e}{e + e_k}$ where $e_k = \dfrac{z_{C,r} k_{C,r} - z_{T,l} k_{T,l}}{k_{T,l} + k_{C,r}}$ |
+| Left side in tension<br>Right side in tension | $z = z_{T,l} + z_{T,r}$ | $N_{Ed} > 0$ and $0 < e < z_{T,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} > 0$ and $-z_{T,r} < e \le 0$<br>$\dfrac{E z^2}{\mu(1/k_{T,l} + 1/k_{T,r})}\,\dfrac{e}{e + e_k}$ where $e_k = \dfrac{z_{T,r} k_{T,r} - z_{T,l} k_{T,l}}{k_{T,l} + k_{T,r}}$ |
+| Left side in compression<br>Right side in tension | $z = z_{C,l} + z_{T,r}$ | $N_{Ed} > 0$ and $e \le -z_{T,r}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $e > z_{C,l}$<br>$\dfrac{E z^2}{\mu(1/k_{C,l} + 1/k_{T,r})}\,\dfrac{e}{e + e_k}$ where $e_k = \dfrac{z_{T,r} k_{T,r} - z_{C,l} k_{C,l}}{k_{C,l} + k_{T,r}}$ |
+| Left side in compression<br>Right side in compression | $z = z_{C,l} + z_{C,r}$ | $N_{Ed} \le 0$ and $0 < e < z_{C,l}$ &nbsp;&nbsp; $\vert$ &nbsp;&nbsp; $N_{Ed} \le 0$ and $-z_{C,r} < e \le 0$<br>$\dfrac{E z^2}{\mu(1/k_{C,l} + 1/k_{C,r})}\,\dfrac{e}{e + e_k}$ where $e_k = \dfrac{z_{C,r} k_{C,r} - z_{C,l} k_{C,l}}{k_{C,l} + k_{C,r}}$ |
+
+$M_{Ed} > 0$ is clockwise, $N_{Ed} > 0$ is tension, $\mu$ see 6.3.1(6).
+
+$e = \dfrac{M_{Ed}}{N_{Ed}} = \dfrac{M_{Rd}}{N_{Rd}}$
 
 ## 6.4 Rotation capacity
 
